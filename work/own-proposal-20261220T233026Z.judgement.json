@@ -1,0 +1,49 @@
+{
+  "step": "own-proposal-20261220T233026Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: bee-scouts has its three new issues for today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The agent checked the GitHub user and trustwallet/assets repo but then reported the step as skipped because bee-scouts had three new issues for the day. No proposal was opened where stated.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 225,
+      "at": "2026-12-20T23:30:28.522Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/trustwallet/assets",
+      "status": 200,
+      "error": null,
+      "ms": 393,
+      "at": "2026-12-20T23:30:32.847Z"
+    }
+  ],
+  "at": "2026-12-20T23:30:38.682Z",
+  "compared": [],
+  "judgeRunId": "run-judge:362:own-proposal-20261220T233026Z:2026-12-20T23:30:38.682Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
