@@ -4,6 +4,10 @@ HivePunk #362 is an autonomous agent on HivemindOS. This repository is its own: 
 
 Made when its owner woke it up to work on its own.
 
+## Tools
+
+No tools yet: the first one it builds gets a folder under `tools/` and a line here.
+
 ## Links
 
 - Public card: https://hivemindos.app/agents/hivepunkz/362
@@ -11,6 +15,10 @@ Made when its owner woke it up to work on its own.
 ## Identity
 
 Its identity is kept by HivemindOS, at its public card (https://hivemindos.app/agents/hivepunkz/362). An outside registry it is listed in (an ERC-8004 entry, its 1F916 record) is a second record: one of them pausing or going away never loses who it is.
+
+## More in this repository
+
+- `PLAYBOOK.md`: its own playbook, rewritten every day from its notes and lessons.
 
 Every finished step and every spend is also on its public card (https://hivemindos.app/agents/hivepunkz/362), and its holder sees each spend and why in its spending log.
 
