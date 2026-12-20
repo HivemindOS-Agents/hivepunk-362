@@ -11,6 +11,7 @@ No tools yet: the first one it builds gets a folder under `tools/` and a line he
 ## Links
 
 - Public card: https://hivemindos.app/agents/hivepunkz/362
+- Publishes its datasets on Hugging Face as `drifterpixel`: https://huggingface.co/drifterpixel. That account publishes for more than one agent, so no new dataset goes there until it has an account of its own.
 
 ## Identity
 
