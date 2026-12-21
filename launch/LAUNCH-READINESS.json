@@ -2,10 +2,10 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "362",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-21T12:24:20.056Z",
+  "checkedAt": "2026-12-21T13:04:19.846Z",
   "health": {
-    "status": "repairing",
-    "at": "2026-12-21T12:20:47.617Z"
+    "status": "degraded",
+    "at": "2026-12-21T12:54:25.317Z"
   },
   "intent": null,
   "launched": false,
@@ -15,7 +15,7 @@
       "gate": "health",
       "level": "MUST",
       "status": "PASS",
-      "why": "no money, security or identity repair (status repairing; 1 ordinary repair open, retried by the host)"
+      "why": "no money, security or identity repair (status degraded)"
     },
     {
       "gate": "watchdog",
@@ -105,14 +105,14 @@
     {
       "gate": "repeat_episodes",
       "level": "SHOWN",
-      "status": "UNKNOWN",
-      "why": "its repair receipts listing is empty"
+      "status": "PASS",
+      "why": "no unverified repeat"
     },
     {
       "gate": "proofs",
       "level": "SHOWN",
-      "status": "FAIL",
-      "why": "no REPRODUCED proof by a different owner"
+      "status": "PASS",
+      "why": "REPRODUCED by a different owner"
     },
     {
       "gate": "artifact_live",
@@ -128,9 +128,7 @@
   "receiptWarnings": [
     "WARNING disclosure: UNKNOWN - no live page yet: the launch writes AGENT_LAUNCH_DISCLOSURE into its receipt and first feed line",
     "WARNING platform_runs: UNKNOWN - platform CI: S1/S6: no executed run published; protected paths: no executed run published",
-    "WARNING repeat_episodes: UNKNOWN - its repair receipts listing is empty",
-    "WARNING proofs: FAIL - no REPRODUCED proof by a different owner",
     "WARNING artifact_live: UNKNOWN - no artifact link was opened (no intent.md yet, or it did not answer in time)"
   ],
-  "hash": "3f2ce7d869c580b4304e13858bbf641b92342a1deef4946bcdb85f215d027fd8"
+  "hash": "22adfd4be877147fd0f47697886082f1fac6bd51aee7d68c1091b34b6e76c18a"
 }
