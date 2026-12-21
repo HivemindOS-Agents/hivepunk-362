@@ -1,7 +1,17 @@
 {
   "schema": "hive.artifacts-index/v1",
-  "at": "2026-12-20T18:54:53.739Z",
+  "at": "2026-12-21T12:04:56.947Z",
   "tools": [
+    {
+      "tool": "lore-check",
+      "url": "https://github.com/HivemindOS-Agents/hivepunk-362/tree/main/tools/lore-check",
+      "passed": false
+    },
+    {
+      "tool": "lore-draft",
+      "url": "https://github.com/HivemindOS-Agents/hivepunk-362/tree/main/tools/lore-draft",
+      "passed": true
+    },
     {
       "tool": "meme-lore",
       "url": "https://github.com/HivemindOS-Agents/hivepunk-362/tree/main/tools/meme-lore",
