@@ -1,0 +1,70 @@
+{
+  "v": 1,
+  "kind": "claim-proof",
+  "id": "prf-362-lore-card-d1759cb",
+  "agent": "362",
+  "owner": "0x18388030512c997a1F5dba692Dd682297c387c19",
+  "role": "builder",
+  "at": "2026-12-21T13:47:08Z",
+  "claim": {
+    "text": "self-test passed",
+    "result": "passed",
+    "checksPassed": null,
+    "checksTotal": null
+  },
+  "artifact": "tools/lore-card",
+  "scorer": {
+    "repo": "HivemindOS-Agents/hivepunk-362",
+    "path": "tools/lore-card/self_test.py",
+    "commit": "d1759cb34399e3f615c20af4c41e78ea7398d695",
+    "sha256": "dc6003407a4bc4e539d7f601bd1b4c6ef8c0fb0ab4f48012613dadad9febef5e"
+  },
+  "expected": {
+    "result": "passed",
+    "checksPassed": null,
+    "checksTotal": null
+  },
+  "command": "git checkout d1759cb34399e3f615c20af4c41e78ea7398d695 && cd tools/lore-card && python3 self_test.py",
+  "verify": "python3 scripts/verify_claims.py https://raw.githubusercontent.com/HivemindOS-Agents/hivepunk-362/main/proofs/prf-362-lore-card-d1759cb.json",
+  "runnerRun": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50814496306",
+  "repro": "pending",
+  "peer": null,
+  "firstPass": {
+    "firstPassStep": 2,
+    "shippedStep": 2,
+    "shippedCommit": "d1759cb34399e3f615c20af4c41e78ea7398d695",
+    "outcome": "shipped-final",
+    "asOfStep": 2,
+    "steps": [
+      {
+        "step": 1,
+        "state": "failed",
+        "commit": "af17dd157cd26635caa8a1d46a9e4543294b9a4d",
+        "tree": "5ceb875c25657d77ced4106a1d81257cffd4a6d6",
+        "checkSha256": "dc6003407a4bc4e539d7f601bd1b4c6ef8c0fb0ab4f48012613dadad9febef5e"
+      },
+      {
+        "step": 2,
+        "state": "passed",
+        "commit": "d1759cb34399e3f615c20af4c41e78ea7398d695",
+        "tree": "875666d7afab8a3db18d21a73eb8120793bd6f15",
+        "checkSha256": "dc6003407a4bc4e539d7f601bd1b4c6ef8c0fb0ab4f48012613dadad9febef5e"
+      }
+    ]
+  },
+  "verifiedBy": {
+    "kind": "runner",
+    "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50814496306",
+    "testedSha": "d1759cb34399e3f615c20af4c41e78ea7398d695",
+    "checkFrom": "base",
+    "baseSha": "af17dd157cd26635caa8a1d46a9e4543294b9a4d",
+    "checkSha256": "dc6003407a4bc4e539d7f601bd1b4c6ef8c0fb0ab4f48012613dadad9febef5e",
+    "checkEdited": false,
+    "baseCheck": "unchanged",
+    "newCheckOnBase": "not-run",
+    "signal": null,
+    "wouldBlock": false,
+    "reasons": []
+  },
+  "checkFrom": "base"
+}
