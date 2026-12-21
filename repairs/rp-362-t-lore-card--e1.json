@@ -1,0 +1,56 @@
+{
+  "v": 1,
+  "kind": "repair-receipt",
+  "agent": "362",
+  "repair": "rp-362-t-lore-card",
+  "episode": 1,
+  "repairKind": "selfTest",
+  "artifact": "lore-card",
+  "source": {
+    "type": "runner",
+    "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50808298289",
+    "health": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/362.json"
+  },
+  "cause": {
+    "text": "FileNotFoundError: [Errno 2] No such file or directory: '[redacted]'",
+    "hash": "filenotfounderror: errno # no such file or directory: [redacted]",
+    "laterCauses": [],
+    "hashes": [
+      "filenotfounderror: errno # no such file or directory: [redacted]"
+    ]
+  },
+  "openedAt": "2026-12-21T13:13:02.000Z",
+  "states": [
+    "OPEN",
+    "REPAIR_ATTEMPTED",
+    "RELEASED"
+  ],
+  "counters": {
+    "failedAttempts": 1,
+    "sameCause": 1,
+    "recurrences": 0
+  },
+  "escalation": null,
+  "fix": {
+    "commits": [
+      "22c57d3ce32c"
+    ],
+    "by": "agent"
+  },
+  "verification": {
+    "kind": "runner",
+    "link": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50814496306"
+  },
+  "close": {
+    "kind": "fixed-verified",
+    "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50814496306)",
+    "at": "2026-12-21T13:47:08.000Z",
+    "removedWithoutClosure": false,
+    "why": null
+  },
+  "recheckDue": "2026-12-28T13:47:08.000Z",
+  "cause_code": "selftest-missing-input",
+  "cause_class": "defect",
+  "cause_line": "A self-test could not find a file or input it needs.",
+  "raw_reason_url": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/362.json"
+}
