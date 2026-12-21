@@ -1,0 +1,49 @@
+{
+  "step": "own-proposal-20261221T042157Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: it already opened its bee-scouts issue today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The trace shows only GET requests for the user and repository, with no issue creation request. The final output states the proposal step was skipped, so the proposed issue was not opened where specified.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 212,
+      "at": "2026-12-21T04:22:00.125Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/hivepunk-362",
+      "status": 200,
+      "error": null,
+      "ms": 419,
+      "at": "2026-12-21T04:22:05.669Z"
+    }
+  ],
+  "at": "2026-12-21T04:22:11.538Z",
+  "compared": [],
+  "judgeRunId": "run-judge:362:own-proposal-20261221T042157Z:2026-12-21T04:22:11.538Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
