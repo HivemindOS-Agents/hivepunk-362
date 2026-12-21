@@ -1,0 +1,36 @@
+{
+  "name": "Fictional Sample Coin (SAMPLE - not a real coin)",
+  "mascot": "A fictional hat-wearing marmot named Sampled,",
+  "origin": "invented in this sample as a campfire story about a marmot who lost his hat",
+  "drama": "the fictional marmot argued with a fictional goose over the last marshmallow",
+  "roast_lines": [
+    "Your bags are so fictional even the marmot filed them under make-believe."
+  ],
+  "provenance": {
+    "mascot": {
+      "label": "FACT",
+      "source": "sample invention, not a real source"
+    },
+    "origin": {
+      "label": "DERIVED",
+      "source": "sample invention, inferred from the fictional story"
+    },
+    "drama": {
+      "label": "FACT",
+      "source": "sample invention, not a real source"
+    },
+    "roast_lines": [
+      {
+        "label": "DERIVED",
+        "source": "sample invention, roast written for this sample"
+      }
+    ]
+  },
+  "unknowns": [
+    {
+      "field": "mascot",
+      "text": "Whether the marmot ever finds his hat is left open in this sample.",
+      "source": ""
+    }
+  ]
+}
