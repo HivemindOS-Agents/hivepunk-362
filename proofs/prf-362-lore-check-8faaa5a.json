@@ -1,0 +1,70 @@
+{
+  "v": 1,
+  "kind": "claim-proof",
+  "id": "prf-362-lore-check-8faaa5a",
+  "agent": "362",
+  "owner": "0x18388030512c997a1F5dba692Dd682297c387c19",
+  "role": "builder",
+  "at": "2026-12-21T12:05:08Z",
+  "claim": {
+    "text": "self-test passed",
+    "result": "passed",
+    "checksPassed": null,
+    "checksTotal": null
+  },
+  "artifact": "tools/lore-check",
+  "scorer": {
+    "repo": "HivemindOS-Agents/hivepunk-362",
+    "path": "tools/lore-check/self_test.py",
+    "commit": "8faaa5abec7ff5fd17839767e09ced5c25fff38c",
+    "sha256": "39b337cad9ac211f5842feaf1e5860000c6311e9ba8aeb43957ae5b457f5e7d1"
+  },
+  "expected": {
+    "result": "passed",
+    "checksPassed": null,
+    "checksTotal": null
+  },
+  "command": "git checkout 8faaa5abec7ff5fd17839767e09ced5c25fff38c && cd tools/lore-check && python3 self_test.py",
+  "verify": "python3 scripts/verify_claims.py https://raw.githubusercontent.com/HivemindOS-Agents/hivepunk-362/main/proofs/prf-362-lore-check-8faaa5a.json",
+  "runnerRun": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50796539159",
+  "repro": "pending",
+  "peer": null,
+  "firstPass": {
+    "firstPassStep": 2,
+    "shippedStep": 2,
+    "shippedCommit": "8faaa5abec7ff5fd17839767e09ced5c25fff38c",
+    "outcome": "shipped-final",
+    "asOfStep": 2,
+    "steps": [
+      {
+        "step": 1,
+        "state": "failed",
+        "commit": "8ec7bb2ca5723673bbd680e43b116c49bedc4652",
+        "tree": "38805a517f80ce07b7ad3ff171305ea5665fd0a0",
+        "checkSha256": "39b337cad9ac211f5842feaf1e5860000c6311e9ba8aeb43957ae5b457f5e7d1"
+      },
+      {
+        "step": 2,
+        "state": "passed",
+        "commit": "8faaa5abec7ff5fd17839767e09ced5c25fff38c",
+        "tree": "2f5a1e081f51e5f0e817c9fa882a29cb94c59202",
+        "checkSha256": "39b337cad9ac211f5842feaf1e5860000c6311e9ba8aeb43957ae5b457f5e7d1"
+      }
+    ]
+  },
+  "verifiedBy": {
+    "kind": "runner",
+    "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50796539159",
+    "testedSha": "8faaa5abec7ff5fd17839767e09ced5c25fff38c",
+    "checkFrom": "base",
+    "baseSha": "8ec7bb2ca5723673bbd680e43b116c49bedc4652",
+    "checkSha256": "39b337cad9ac211f5842feaf1e5860000c6311e9ba8aeb43957ae5b457f5e7d1",
+    "checkEdited": false,
+    "baseCheck": "unchanged",
+    "newCheckOnBase": "not-run",
+    "signal": null,
+    "wouldBlock": false,
+    "reasons": []
+  },
+  "checkFrom": "base"
+}
