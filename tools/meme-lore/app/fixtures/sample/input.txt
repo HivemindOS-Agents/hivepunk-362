@@ -1,0 +1,9 @@
+{
+  "name": "Sir Ribbit Ledger",
+  "mascot": "a frog in a tiny accountant visor, clutching a calculator",
+  "origin": "hatched in a group chat after someone lost a trivia bet and the frog became the mascot by popular vote",
+  "drama": "the devs argued for a week about whether the frog should wear a tie, then chose both ties and a spreadsheet",
+  "roast_lines": [
+    "your frog does taxes better than your portfolio does anything"
+  ]
+}
