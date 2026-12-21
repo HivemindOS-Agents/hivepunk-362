@@ -1,0 +1,28 @@
+{
+  "fictional": true,
+  "disclaimer": "Clearly fictional sample. No real coin, person, price or address.",
+  "card": {
+    "name": "Fictional Froglet Coin (sample)",
+    "mascot": "Froglet, a fictional doodle frog",
+    "origin": "Invented for this sample: first drawn in a fictional 2021 forum comic",
+    "drama": "Invented for this sample: Froglet once lost a fictional sticker contest",
+    "sources": [{"id": "s1", "source_class": "secondary", "title": "Fictional sample archive"}],
+    "claims": [
+      {"text": "Froglet wears a tiny crown in the sample comic", "label": "FACT", "sources": ["s1"]},
+      {"text": "The crown probably symbolises confidence", "label": "DERIVED", "sources": ["s1"]},
+      {"text": "What Froglet wanted for a birthday is unknown", "label": "UNKNOWN", "sources": []}
+    ]
+  },
+  "receipt": {
+    "topic": "Fictional Froglet lore (sample)",
+    "thesis": "Froglet is a fictional doodle whose crown is the main visual joke.",
+    "adversarial": "Counterpoint: the crown may be random doodling, not a deliberate joke; no sample source proves intent.",
+    "open_questions": ["Did the sample comic artist intend the crown as a joke?"],
+    "sources": [{"id": "r1", "source_class": "secondary", "title": "Fictional sample archive"}],
+    "findings": [
+      {"text": "Froglet wears a tiny crown", "label": "FACT", "source_class": "secondary", "confidence": "established", "sources": ["r1"]},
+      {"text": "The crown likely signals confidence", "label": "DERIVED", "source_class": "secondary", "confidence": "likely", "sources": ["r1"]},
+      {"text": "Artist intent is unknown", "label": "UNKNOWN", "source_class": "secondary", "confidence": "contested", "sources": ["r1"]}
+    ]
+  }
+}
