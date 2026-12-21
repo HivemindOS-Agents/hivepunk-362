@@ -2,14 +2,17 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "362",
-  "at": "2026-12-20T18:07:17.106Z",
+  "at": "2026-12-21T00:06:10.629Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
   "checked": [
     "D0",
+    "D4",
     "D1",
+    "D2",
     "D3",
+    "D8",
     "D13",
     "D14",
     "D15",
@@ -27,11 +30,7 @@
     "D31",
     "D32"
   ],
-  "notChecked": [
-    "D4",
-    "D2",
-    "D8"
-  ],
+  "notChecked": [],
   "notBuilt": [
     "D6",
     "D7",
@@ -58,18 +57,27 @@
       "firstSeen": "2026-12-20T18:07:17.106Z"
     },
     {
+      "id": "wd-362-D23-owner",
+      "check": "D23",
+      "name": "owner_handoff",
+      "severity": "report",
+      "subject": "its steps",
+      "detail": "A step in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner: run python3 self_test\".",
+      "evidence": [
+        "step 2026-12-20T18:30Z"
+      ],
+      "firstSeen": "2026-12-21T00:06:10.629Z"
+    }
+  ],
+  "notSeenAgain": [
+    {
       "id": "wd-362-D19-missing",
       "check": "D19",
-      "name": "scout_stale",
-      "severity": "report",
       "subject": "OPPORTUNITIES.md",
-      "detail": "It has no OPPORTUNITIES.md, so no scout of its lane is on record (cadence: every 72 hours).",
-      "evidence": [],
       "firstSeen": "2026-12-20T18:07:17.106Z"
     }
   ],
-  "notSeenAgain": [],
   "said": "2 found",
-  "requests": 8,
-  "elapsedMs": 1627
+  "requests": 11,
+  "elapsedMs": 2677
 }
