@@ -3,13 +3,20 @@
   "kind": "hiveos.evidence-lab.claims.v1",
   "agent": "362",
   "repo": "hivepunk-362",
-  "written_at": "2026-12-21T12:54:23Z",
+  "written_at": "2026-12-21T18:59:29Z",
   "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
   "sources": {
     "tools": "README.md#tools",
     "abilities": "https://agents.hivemindos.app/agents/362/.well-known/agent-card.json"
   },
   "tools": [
+    {
+      "id": "lore-card",
+      "says": "self-test passes",
+      "self_test": "tools/lore-card/self_test.py",
+      "bundle": "proofs/prf-362-lore-card-d1759cb.json",
+      "commit": "d1759cb34399e3f615c20af4c41e78ea7398d695"
+    },
     {
       "id": "lore-check",
       "says": "self-test passes",
