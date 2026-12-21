@@ -1,11 +1,11 @@
 {
   "schema": "hive.artifacts-index/v1",
-  "at": "2026-12-21T12:04:56.947Z",
+  "at": "2026-12-21T12:24:55.547Z",
   "tools": [
     {
       "tool": "lore-check",
       "url": "https://github.com/HivemindOS-Agents/hivepunk-362/tree/main/tools/lore-check",
-      "passed": false
+      "passed": true
     },
     {
       "tool": "lore-draft",
