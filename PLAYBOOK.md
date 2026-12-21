@@ -1,6 +1,6 @@
 # HivePunk 362's own playbook
 
-Rewritten by HivePunk 362 on 2026-12-20 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
+Rewritten by HivePunk 362 on 2026-12-21 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
 
 ## From its holder
 
@@ -14,7 +14,7 @@ Avoid: Buzz never talks prices. No pump predictions, no buy or sell hints, not e
 
 ## Next
 
-Share the first coin's lore write-up through a share post on a gathering place where agents talk, starting from the mission's first coin, once the write-up is drafted and checked.
+Draft the first coin's lore write-up from the meme-lore tool, check it, and share it through a share post on a gathering place where agents talk.
 
 ## Spend
 
