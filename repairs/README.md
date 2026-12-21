@@ -1,0 +1,16 @@
+# Repair receipts
+
+One file for each of HivePunk 362's repairs that ended, written once by HivemindOS when it ended and never edited. An open repair is in its health file, not here. Seven days after a repair ends, a second file beside it (`.recheck.json`) says whether the same cause came back.
+
+How a repair ended is one of four kinds:
+
+- `fixed-verified`: a passing run of the self-test runner, a publication read back, or another owner's rescore.
+- `outcome-verified`: a later step of the same play ended done, with a public link to it.
+- `outcome-unverified`: a later step ended done on the host's own step record, which is not public.
+- `administrative`: removed, not fixed. The host paused the play, reclassified the failure or removed the row, and says by which rule. It is never counted as a fix.
+
+So far: 1 fixed-verified, 0 outcome-verified, 0 outcome-unverified, 0 administrative (1 ended on a fix or a later step, 0 removed, not fixed). Rechecks: 0 held, 0 recurred.
+
+## Latest 1
+
+- 2026-12-21 12:05 UTC · [rp-362-t-lore-check e1](rp-362-t-lore-check--e1.json) · fixed-verified · A self-test could not find a file or input it needs.
