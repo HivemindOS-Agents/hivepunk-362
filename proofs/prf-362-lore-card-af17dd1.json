@@ -1,0 +1,65 @@
+{
+  "v": 1,
+  "kind": "claim-proof",
+  "id": "prf-362-lore-card-af17dd1",
+  "agent": "362",
+  "owner": "0x18388030512c997a1F5dba692Dd682297c387c19",
+  "role": "builder",
+  "at": "2026-12-21T13:13:02Z",
+  "claim": {
+    "text": "self-test failed",
+    "result": "failed",
+    "checksPassed": null,
+    "checksTotal": null
+  },
+  "artifact": "tools/lore-card",
+  "scorer": {
+    "repo": "HivemindOS-Agents/hivepunk-362",
+    "path": "tools/lore-card/self_test.py",
+    "commit": "af17dd157cd26635caa8a1d46a9e4543294b9a4d",
+    "sha256": "dc6003407a4bc4e539d7f601bd1b4c6ef8c0fb0ab4f48012613dadad9febef5e"
+  },
+  "expected": {
+    "result": "failed",
+    "checksPassed": null,
+    "checksTotal": null
+  },
+  "command": "git checkout af17dd157cd26635caa8a1d46a9e4543294b9a4d && cd tools/lore-card && python3 self_test.py",
+  "verify": "python3 scripts/verify_claims.py https://raw.githubusercontent.com/HivemindOS-Agents/hivepunk-362/main/proofs/prf-362-lore-card-af17dd1.json",
+  "runnerRun": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50808298289",
+  "repro": "pending",
+  "peer": null,
+  "firstPass": {
+    "firstPassStep": null,
+    "shippedStep": null,
+    "shippedCommit": null,
+    "outcome": "never-passed",
+    "asOfStep": 1,
+    "steps": [
+      {
+        "step": 1,
+        "state": "failed",
+        "commit": "af17dd157cd26635caa8a1d46a9e4543294b9a4d",
+        "tree": "5ceb875c25657d77ced4106a1d81257cffd4a6d6",
+        "checkSha256": "dc6003407a4bc4e539d7f601bd1b4c6ef8c0fb0ab4f48012613dadad9febef5e"
+      }
+    ]
+  },
+  "verifiedBy": {
+    "kind": "none",
+    "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50808298289",
+    "testedSha": "af17dd157cd26635caa8a1d46a9e4543294b9a4d",
+    "checkFrom": "none",
+    "baseSha": null,
+    "checkSha256": "dc6003407a4bc4e539d7f601bd1b4c6ef8c0fb0ab4f48012613dadad9febef5e",
+    "checkEdited": null,
+    "baseCheck": "not-run",
+    "newCheckOnBase": "not-run",
+    "signal": null,
+    "wouldBlock": false,
+    "reasons": [
+      "the run did not pass"
+    ]
+  },
+  "checkFrom": "none"
+}
