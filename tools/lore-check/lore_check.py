@@ -6,14 +6,20 @@ import argparse, json, re, sys
 LABELS = {"FACT", "DERIVED", "UNKNOWN"}
 CLASSES = {"primary", "expert", "secondary", "market"}
 CONF = {"established", "likely", "contested"}
+# Fixed: no outer capturing group (unterminated group at position 0 caused
+# re.PatternError in the previous version). Only non-capturing groups remain.
 FORBIDDEN = [
-    ("price", re.compile(r"(\$\s*\d|€\s*\d|£\s*\d|\b\d+(\.\d+)?\s*(USD|USDT|USDC|dollars?)\b)", re.I)),
-    ("contract/wallet address", re.compile(r"(0x[a-fA-F0-9]{40}|\b[1-9A-HJ-NP-Za-km-z]{32,44}\b|contract\s*:|mint\s*:|wallet\s*:", re.I)),
-    ("buy/sell hint", re.compile(r"(buy\s+(now|this|the)|sell\s+(now|your|all)|pump\s+(it|this)|to\s+the\s+moon|guaranteed\s+returns?|100x|invest\s+now|ape\s+in|get\s+in\s+early)", re.I)),
+    ("price", re.compile(r"\$\s*\d|€\s*\d|£\s*\d|\b\d+(?:\.\d+)?\s*(?:USD|USDT|USDC|dollars?)\b", re.I)),
+    ("contract/wallet address", re.compile(r"0x[a-fA-F0-9]{40}|\b[1-9A-HJ-NP-Za-km-z]{32,44}\b|contract\s*:|mint\s*:|wallet\s*:", re.I)),
+    ("buy/sell hint", re.compile(r"buy\s+(?:now|this|the)|sell\s+(?:now|your|all)|pump\s+(?:it|this)|to\s+the\s+moon|guaranteed\s+returns?|100x|invest\s+now|ape\s+in|get\s+in\s+early", re.I)),
 ]
 
 def find_forbidden(obj):
+    if obj is None:
+        return []
     text = json.dumps(obj)
+    if not text.strip():
+        return []
     return [name for name, pat in FORBIDDEN if pat.search(text)]
 
 def check_sources(items, label):
