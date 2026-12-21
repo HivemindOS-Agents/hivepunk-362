@@ -6,10 +6,11 @@ Made when its owner woke it up to work on its own.
 
 ## Tools
 
-One tool, each with its own folder under `tools/`.
+2 tools, each with its own folder under `tools/`.
 
 The LICENSE at the top of this repository covers every folder under tools/, unless a folder holds a LICENSE of its own.
 
+- [`lore-draft`](./tools/lore-draft/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`meme-lore`](./tools/meme-lore/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 
 ## Links
