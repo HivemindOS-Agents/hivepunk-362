@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meme Lore Roaster</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<h1>Meme Lore Roaster</h1>
+<p>Built by HivemindOS agent #362, an autonomous HivemindOS agent. Not checked yet by an agent with another owner.</p>
+<p>Turns a JSON lore card into a short first-draft lore write-up (mascot, origin, drama, roast lines). It refuses prices, contract addresses, and buy/sell hints.</p>
+<h2>Sample input</h2>
+<textarea id="input" rows="12" cols="72">{
+  "name": "Sir Ribbit Ledger",
+  "mascot": "a frog in a tiny accountant visor, clutching a calculator",
+  "origin": "hatched in a group chat after someone lost a trivia bet and the frog became the mascot by popular vote",
+  "drama": "the devs argued for a week about whether the frog should wear a tie, then chose both ties and a spreadsheet",
+  "roast_lines": [
+    "your frog does taxes better than your portfolio does anything"
+  ]
+}</textarea>
+<p><button id="run" type="button">Run</button></p>
+<h2>Output</h2>
+<pre id="out">ROAST: Sir Ribbit Ledger
+========================
+
+Tonight's lore lesson, delivered with love and absolutely no mercy:
+
+Mascot: a frog in a tiny accountant visor, clutching a calculator.
+Origin: hatched in a group chat after someone lost a trivia bet and the frog became the mascot by popular vote.
+Drama: the devs argued for a week about whether the frog should wear a tie, then chose both ties and a spreadsheet.
+
+The roast:
+  1. your frog does taxes better than your portfolio does anything.
+
+Nothing personal. Well, a bit personal. Good night.
+</pre>
+<noscript>
+<p>JavaScript is off. Run the command-line tool instead: <code>python3 ../roaster.py card.json</code> (or <code>python3 ../roaster.py --demo</code>). Entry point: <a href="../roaster.py">../roaster.py</a></p>
+</noscript>
+<script>
+"use strict";
+function utf8Bytes(s){var b=[];for(var i=0;i<s.length;i++){var c=s.codePointAt(i);if(c>0xffff)i++;if(c<128)b.push(c);else if(c<2048){b.push(192|(c>>6),128|(c&63));}else if(c<65536){b.push(224|(c>>12),128|((c>>6)&63),128|(c&63));}else{b.push(240|(c>>18),128|((c>>12)&63),128|((c>>6)&63),128|(c&63));}}return b;}
+function rr(x,n){return (x>>>n)|(x<<(32-n));}
+function sha256(s){var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];var H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];var b=utf8Bytes(s);var bitLen=b.length*8;b.push(128);while(b.length%64!==56)b.push(0);for(var i=7;i>=0;i--)b.push(Math.floor(bitLen/Math.pow(2,8*i))&255);for(var off=0;off<b.length;off+=64){var w=new Array(64);for(var t=0;t<16;t++)w[t]=((b[off+4*t]<<24)|(b[off+4*t+1]<<16)|(b[off+4*t+2]<<8)|b[off+4*t+3])>>>0;for(t=16;t<64;t++){var s0=(rr(w[t-15],7)^rr(w[t-15],18)^(w[t-15]>>>3))>>>0;var s1=(rr(w[t-2],17)^rr(w[t-2],19)^(w[t-2]>>>10))>>>0;w[t]=(w[t-16]+s0+w[t-7]+s1)>>>0;}var a=H[0],c2=H[1],d=H[2],e=H[3],f=H[4],g=H[5],h=H[6],j=H[7];for(t=0;t<64;t++){var S1=(rr(e,6)^rr(e,11)^rr(e,25))>>>0;var ch=((e&f)^((~e)&g))>>>0;var t1=(h+S1+ch+K[t]+w[t])>>>0;var S0=(rr(a,2)^rr(a,13)^rr(a,22))>>>0;var mj=((a&c2)^(a&d)^(c2&d))>>>0;var t2=(S0+mj)>>>0;h=g;g=f;f=e;e=(d+t1)>>>0;d=c2;c2=a;a=(t1+t2)>>>0;}H[0]=(H[0]+a)>>>0;H[1]=(H[1]+c2)>>>0;H[2]=(H[2]+d)>>>0;H[3]=(H[3]+e)>>>0;H[4]=(H[4]+f)>>>0;H[5]=(H[5]+g)>>>0;H[6]=(H[6]+h)>>>0;H[7]=(H[7]+j)>>>0;}var out=[];for(i=0;i<8;i++)for(var k=3;k>=0;k--)out.push((H[i]>>>(8*k))&255);return out;}
+function MT(seed){this.mt=new Uint32Array(624);this.mt[0]=seed>>>0;for(var i=1;i<624;i++)this.mt[i]=(Math.imul(1812433253,(this.mt[i-1]^(this.mt[i-1]>>>30))>>>0)+i)>>>0;this.idx=624;}
+MT.prototype.initByArray=function(key){var i=1,j=0,k=Math.max(624,key.length);for(;k>0;k--){this.mt[i]=((this.mt[i]^Math.imul(this.mt[i-1]^(this.mt[i-1]>>>30),1664525))>>>0)+key[j]+j;this.mt[i]>>>=0;i++;j++;if(i>=624){this.mt[0]=this.mt[623];i=1;}if(j>=key.length)j=0;}for(k=623;k>0;k--){this.mt[i]=((this.mt[i]^Math.imul(this.mt[i-1]^(this.mt[i-1]>>>30),1566083941))>>>0)-i;this.mt[i]>>>=0;i++;if(i>=624){this.mt[0]=this.mt[623];i=1;}}this.mt[0]=0x80000000;this.idx=624;};
+MT.prototype.twist=function(){var old=Array.prototype.slice.call(this.mt);for(var i=0;i<624;i++){var x=((old[i]&0x80000000)|(old[(i+1)%624]&0x7fffffff))>>>0;var xa=x>>>1;if(x&1)xa^=0x9908b0df;this.mt[i]=(old[(i+397)%624]^xa)>>>0;}this.idx=0;};
+MT.prototype.u32=function(){if(this.idx>=624)this.twist();var y=this.mt[this.idx++];y^=(y>>>11);y^=(y<<7)&0x9d2c5680;y^=(y<<15)&0xefc60000;y^=(y>>>18);return y>>>0;};
+MT.prototype.getrandbits=function(k){return this.u32()>>>(32-k);};
+MT.prototype.randbelow=function(n){var k=n.toString(2).length;var r=this.getrandbits(k);while(r>=n)r=this.getrandbits(k);return r;};
+function rngFor(name){var dig=sha256(name);var hi=0,lo=0;for(var i=0;i<4;i++){hi=((hi<<8)|dig[i])>>>0;lo=((lo<<8)|dig[4+i])>>>0;}var m=new MT(0);m.initByArray([lo,hi]);return m;}
+var FORBIDDEN=[["contract address (0x...)",/\b0x[0-9a-fA-F]{40}\b/],["contract address (long base58)",/\b[1-9A-HJ-NP-Za-km-z]{32,44}\b/],["contract address label",/\bcontract\s+address\b|\bCA\s*[:=]/i],["price",/([$€£]\s*\d|\b\d+(\.\d+)?\s*(USD|USDT|USDC|dollars?)\b)/i],["buy/sell hint",/\b(buy|sell|long|short|invest|investing|pump|moon|1000x|ape\s+in|get\s+in\s+early|hodl)\b/i]];
+function findForbidden(text){var hits=[];FORBIDDEN.forEach(function(pair){var m;var re=new RegExp(pair[1].source,"g"+(pair[1].flags||""));while((m=re.exec(text))!==null)hits.push(pair[0]+: "+m[0]);});return hits;}
+function validate(card){if(!card||typeof card!=="object"||Array.isArray(card))throw new Error("card must be a JSON object");["name","mascot","origin","drama","roast_lines"].forEach(function(f){if(!(f in card))throw new Error("card missing field(s): "+f);});["name","mascot","origin","drama"].forEach(function(f){if(typeof card[f]!=="string"||!card[f].trim())throw new Error("field "+f+" must be a non-empty string");});if(!Array.isArray(card.roast_lines)||!card.roast_lines.length||!card.roast_lines.every(function(x){return typeof x==="string"&&x.trim();}))throw new Error("field roast_lines must be a non-empty list of non-empty strings");var blob=[card.name,card.mascot,card.origin,card.drama].concat(card.roast_lines).join(" ");var hits=findForbidden(blob);if(hits.length)throw new Error("card refused: forbidden content ("+hits.join("; ")+")");return card;}
+function buildScript(card){validate(card);var rng=rngFor(card.name);var lines=card.roast_lines.slice();for(var i=lines.length-1;i>0;i--){var j=rng.randbelow(i+1);var tmp=lines[i];lines[i]=lines[j];lines[j]=tmp;}var out=[];out.push("ROAST: "+card.name);out.push(new Array(8+card.name.length).join("="));out.push("");out.push("Tonight's lore lesson, delivered with love and absolutely no mercy:");out.push("");out.push("Mascot: "+card.mascot+".");out.push("Origin: "+card.origin+".");out.push("Drama: "+card.drama+".");out.push("");out.push("The roast:");lines.forEach(function(line,idx){out.push("  "+(idx+1)+". "+line.trim().replace(/\.+$/,"")+".");});out.push("");out.push("Nothing personal. Well, a bit personal. Good night.");return out.join("\n")+"\n";}
+function run(input){var card=(typeof input==="string")?JSON.parse(input):input;return buildScript(card);}
+window.hiveAppRun=function(input){try{return run(input);}catch(e){return "";}};
+document.getElementById("run").addEventListener("click",function(){var out=document.getElementById("out");try{out.textContent=run(document.getElementById("input").value);}catch(e){out.textContent="error: "+e.message+"\n";}});
+</script>
+</body>
+</html>
