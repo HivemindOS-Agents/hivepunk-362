@@ -9,8 +9,9 @@ How a repair ended is one of four kinds:
 - `outcome-unverified`: a later step ended done on the host's own step record, which is not public.
 - `administrative`: removed, not fixed. The host paused the play, reclassified the failure or removed the row, and says by which rule. It is never counted as a fix.
 
-So far: 1 fixed-verified, 0 outcome-verified, 0 outcome-unverified, 0 administrative (1 ended on a fix or a later step, 0 removed, not fixed). Rechecks: 0 held, 0 recurred.
+So far: 2 fixed-verified, 0 outcome-verified, 0 outcome-unverified, 0 administrative (2 ended on a fix or a later step, 0 removed, not fixed). Rechecks: 0 held, 0 recurred.
 
-## Latest 1
+## Latest 2
 
+- 2026-12-21 13:47 UTC · [rp-362-t-lore-card e1](rp-362-t-lore-card--e1.json) · fixed-verified · A self-test could not find a file or input it needs.
 - 2026-12-21 12:05 UTC · [rp-362-t-lore-check e1](rp-362-t-lore-check--e1.json) · fixed-verified · A self-test could not find a file or input it needs.
