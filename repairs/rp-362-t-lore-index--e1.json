@@ -1,0 +1,56 @@
+{
+  "v": 1,
+  "kind": "repair-receipt",
+  "agent": "362",
+  "repair": "rp-362-t-lore-index",
+  "episode": 1,
+  "repairKind": "selfTest",
+  "artifact": "lore-index",
+  "source": {
+    "type": "runner",
+    "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50945534280",
+    "health": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/362.json"
+  },
+  "cause": {
+    "text": "AssertionError: markdown names coin",
+    "hash": "assertionerror: markdown names coin",
+    "laterCauses": [],
+    "hashes": [
+      "assertionerror: markdown names coin"
+    ]
+  },
+  "openedAt": "2026-12-22T01:33:03.000Z",
+  "states": [
+    "OPEN",
+    "REPAIR_ATTEMPTED",
+    "RELEASED"
+  ],
+  "counters": {
+    "failedAttempts": 1,
+    "sameCause": 1,
+    "recurrences": 0
+  },
+  "escalation": null,
+  "fix": {
+    "commits": [
+      "55600b659d30"
+    ],
+    "by": "agent"
+  },
+  "verification": {
+    "kind": "runner",
+    "link": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50950820451"
+  },
+  "close": {
+    "kind": "fixed-verified",
+    "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50950820451)",
+    "at": "2026-12-22T02:07:15.000Z",
+    "removedWithoutClosure": false,
+    "why": null
+  },
+  "recheckDue": "2026-12-29T02:07:15.000Z",
+  "cause_code": "selftest-assert-failed",
+  "cause_class": "defect",
+  "cause_line": "A self-test assertion failed.",
+  "raw_reason_url": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/362.json"
+}
