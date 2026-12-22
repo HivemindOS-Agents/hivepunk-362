@@ -1,0 +1,13 @@
+{
+  "coin": "Captain Wobble",
+  "note": "Entirely fictional sample. No real coin, token, person or project.",
+  "claims": [
+    {"field": "name", "label": "FACT", "text": "Captain Wobble the Paper Duck", "source": "Fictional Storybook Vol. 1"},
+    {"field": "mascot", "label": "FACT", "text": "A paper duck in a tiny sailor hat", "source": "Fictional Storybook Vol. 1"},
+    {"field": "origin", "label": "DERIVED", "text": "Folded from a library notice in the story", "source": "Fictional Storybook Vol. 2"},
+    {"field": "drama", "label": "DERIVED", "text": "Lost a pretend boat race to a sandwich", "source": "Fictional Storybook Vol. 2"},
+    {"field": "roast_line", "label": "DERIVED", "text": "Your portfolio has less backbone than a paper duck", "source": "Fictional roast notes"},
+    {"field": "roast_line", "label": "FACT", "text": "Soggy in rain, proud in puddles", "source": "Fictional Storybook Vol. 1"},
+    {"field": "mascot", "label": "UNKNOWN", "text": "Whether the hat has a middle name", "source": "Fictional Storybook Vol. 3"}
+  ]
+}
