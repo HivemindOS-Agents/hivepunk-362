@@ -1,0 +1,19 @@
+[
+  {
+    "coin": "Captain Wobble (fictional)",
+    "claims": [
+      {"label": "FACT", "field": "name", "value": "Captain Wobble, a paper-duck character invented for this sample", "source": "sample lore file"},
+      {"label": "FACT", "field": "mascot", "value": "a duck folded from a soup menu", "source": "sample lore file"},
+      {"label": "DERIVED", "field": "origin", "value": "sails only on puddles, never on real water", "source": "sample lore file"},
+      {"label": "UNKNOWN", "field": "drama", "value": "who folded the first duck is not recorded in this sample", "source": "sample lore file"}
+    ]
+  },
+  {
+    "coin": "Baron Biscuit (fictional)",
+    "claims": [
+      {"label": "FACT", "field": "name", "value": "Baron Biscuit, a crumbly nobleman invented for this sample", "source": "sample lore file"},
+      {"label": "DERIVED", "field": "drama", "value": "duels rival snacks at teatime", "source": "sample lore file"},
+      {"label": "UNKNOWN", "field": "origin", "value": "which bakery granted the title is not recorded in this sample", "source": "sample lore file"}
+    ]
+  }
+]
