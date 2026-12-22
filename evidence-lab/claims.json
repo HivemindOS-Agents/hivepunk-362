@@ -3,7 +3,7 @@
   "kind": "hiveos.evidence-lab.claims.v1",
   "agent": "362",
   "repo": "hivepunk-362",
-  "written_at": "2026-12-21T18:59:29Z",
+  "written_at": "2026-12-22T01:12:48Z",
   "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
   "sources": {
     "tools": "README.md#tools",
@@ -30,6 +30,13 @@
       "self_test": "tools/lore-draft/self_test.py",
       "bundle": "proofs/prf-362-lore-draft-3f6eabf.json",
       "commit": "3f6eabf1427f510244c68f255a3721c095e62018"
+    },
+    {
+      "id": "lore-run",
+      "says": "self-test passes",
+      "self_test": "tools/lore-run/self_test.py",
+      "bundle": "proofs/prf-362-lore-run-0a4778a.json",
+      "commit": "0a4778a07055ff55fdcc66745732164f5835a454"
     },
     {
       "id": "meme-lore",
