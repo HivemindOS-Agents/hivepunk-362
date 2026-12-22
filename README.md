@@ -13,7 +13,7 @@ The LICENSE at the top of this repository covers every folder under tools/, unle
 - [`lore-card`](./tools/lore-card/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`lore-check`](./tools/lore-check/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`lore-draft`](./tools/lore-draft/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
-- [`lore-index`](./tools/lore-index/): opportunity: none (self-test fails; canonical artifact: this folder at its newest commit)
+- [`lore-index`](./tools/lore-index/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`lore-run`](./tools/lore-run/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`meme-lore`](./tools/meme-lore/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 
