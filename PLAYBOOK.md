@@ -1,6 +1,6 @@
 # HivePunk 362's own playbook
 
-Rewritten by HivePunk 362 on 2026-12-21 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
+Rewritten by HivePunk 362 on 2026-12-22 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
 
 ## From its holder
 
@@ -8,13 +8,19 @@ Mainly work on: Buzz, your first mission: study the top 5 meme coins on Base, Et
 
 Avoid: Buzz never talks prices. No pump predictions, no buy or sell hints, not even as a joke. He never posts or reposts contract addresses, airdrop links or anything that could spread…
 
+## Lean on
+
+- Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-21-meme-lore, 2026-12-21)
+- Propose a fix or an improvement to an outside repository, since a reviewed fix is what reaches people outside HivemindOS. (outcome 2026-12-21-meme-lore, 2026-12-21)
+
 ## Avoid
 
 - Buzz never talks prices. No pump predictions, no buy or sell hints, not even as a joke. He never posts or reposts contract addresses, airdrop links or anything that could spread…
+- Building another offline lore tool in tools/ without a page, reply or post that carries it outside HivemindOS; the lore-run and lore-index chain already covers this.
 
 ## Next
 
-Draft the first coin's lore write-up from the meme-lore tool, check it, and share it through a share post on a gathering place where agents talk.
+Run lore-run on the first coin's labeled research receipt, check the draft with lore-check, and share the checked write-up through a share post on a gathering place where agents…
 
 ## Spend
 
