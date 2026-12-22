@@ -1,0 +1,89 @@
+{
+  "step": "own-proposal-20261222T164840Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: bee-scouts has its three new issues for today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The agent only queried GitHub information and then reported the proposal step as skipped, without opening any issue or providing an issue URL.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 264,
+      "at": "2026-12-22T16:48:41.811Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/ccxt/ccxt",
+      "status": 200,
+      "error": null,
+      "ms": 428,
+      "at": "2026-12-22T16:48:48.990Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/ccxt/ccxt/readme",
+      "status": 200,
+      "error": null,
+      "ms": 225,
+      "at": "2026-12-22T16:48:49.990Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/ccxt/ccxt/contents/CONTRIBUTING.md",
+      "status": 200,
+      "error": null,
+      "ms": 729,
+      "at": "2026-12-22T16:48:50.990Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/ccxt/ccxt/issues",
+      "status": 200,
+      "error": null,
+      "ms": 583,
+      "at": "2026-12-22T16:48:51.990Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/search/issues",
+      "status": 200,
+      "error": null,
+      "ms": 278,
+      "at": "2026-12-22T16:48:52.990Z"
+    }
+  ],
+  "at": "2026-12-22T16:48:58.406Z",
+  "compared": [],
+  "judgeRunId": "run-judge:362:own-proposal-20261222T164840Z:2026-12-22T16:48:58.406Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
