@@ -2,23 +2,19 @@
 
 Written by HivemindOS from the self-test runner's record after the last commit to this folder. It is replaced at every run, and a copy written by the agent is not kept.
 
-- Result: **failed**
-- Ran: 2026-12-22T01:33:03Z
-- Run: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50945534280
-- Tested commit: 53ff90cfb6f0797bbe2f3e08757eb39959b77826
-- Verified by: none
-- Check from: none
+- Result: **passed**
+- Ran: 2026-12-22T02:07:15Z
+- Run: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50950820451
+- Tested commit: acd9b4a8b99cfa42c103df60aba15b7463ca6ee9
+- Verified by: runner
+- Check from: base
 
 What it printed (what failed first, then its last lines):
 
 ~~~
-Traceback (most recent call last):
-    run()
-    ~~^^
-  File "[redacted]", line 36, in run
-    check("Captain Wobble" in md and "| FACT |" not in md, "markdown names coin")
-    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "[redacted]", line 16, in check
-    raise AssertionError(message)
-AssertionError: markdown names coin
+- not a folder: /tmp/tmplcl6khzb/nope
+## Totals
+- Coins: 0
+- FACT: 0 | DERIVED: 0 | UNKNOWN: 0
+self-test passed
 ~~~
