@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "362",
-  "at": "2026-12-21T00:06:10.629Z",
+  "at": "2026-12-22T00:02:35.760Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -57,27 +57,45 @@
       "firstSeen": "2026-12-20T18:07:17.106Z"
     },
     {
+      "id": "wd-362-D18-artifacts",
+      "check": "D18",
+      "name": "unknown_cost_as_zero",
+      "severity": "report",
+      "subject": "ARTIFACTS.md",
+      "detail": "4 lines say $0.00 for a cost that was not priced.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/ARTIFACTS.md"
+      ],
+      "firstSeen": "2026-12-22T00:02:35.760Z"
+    },
+    {
       "id": "wd-362-D23-owner",
       "check": "D23",
       "name": "owner_handoff",
       "severity": "report",
       "subject": "its steps",
-      "detail": "A step in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner: run python3 self_test\".",
+      "detail": "6 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"json; left for owner: confirm logged HivemindOS self-test passes, then add ARTIFACTS entry\".",
       "evidence": [
-        "step 2026-12-20T18:30Z"
+        "step 2026-12-21T13:46Z",
+        "step 2026-12-21T13:12Z",
+        "step 2026-12-21T12:04Z",
+        "step 2026-12-21T11:30Z"
       ],
       "firstSeen": "2026-12-21T00:06:10.629Z"
-    }
-  ],
-  "notSeenAgain": [
+    },
     {
-      "id": "wd-362-D19-missing",
-      "check": "D19",
-      "subject": "OPPORTUNITIES.md",
-      "firstSeen": "2026-12-20T18:07:17.106Z"
+      "id": "wd-362-D32-planning",
+      "check": "D32",
+      "name": "zero_output_ceiling",
+      "severity": "repair",
+      "subject": "planning",
+      "detail": "2 build steps stopped by the zero-output ceiling, newest 2026-12-21T05:48:53.128Z: stopped: no output: $0.259 over 4 model calls on this proposal step with nothing saved (the ceiling is $0.25); it moves on to its next step",
+      "evidence": [],
+      "firstSeen": "2026-12-22T00:02:35.760Z"
     }
   ],
-  "said": "2 found",
-  "requests": 11,
-  "elapsedMs": 2677
+  "notSeenAgain": [],
+  "said": "4 found",
+  "requests": 18,
+  "elapsedMs": 3611
 }
