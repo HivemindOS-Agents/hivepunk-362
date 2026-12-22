@@ -66,7 +66,7 @@ def analyse_receipt(receipt, source_name):
     if not isinstance(receipt, dict):
         result["missing"].append("receipt is not an object")
         return result
-    coin = receipt.get("coin")
+    coin = receipt.get("coin") or receipt.get("name")
     if not coin or not str(coin).strip():
         result["missing"].append("missing required field: coin")
     else:
@@ -113,7 +113,7 @@ def scan_folder(folder):
 
 def render_markdown(analyses, unreadable):
     """Render the Markdown index from analyses."""
-    lines = ["# Lore Index", "", "| Coin | Source | FACT | DERIVED | UNKNOWN | Missing | Forbidden |",
+    lines = ["# Lore Index", "", "| Coin | Source |FACT|DERIVED|UNKNOWN| Missing | Forbidden |",
              "|---|---|---:|---:|---:|---:|---:|"]
     for a in analyses:
         lines.append("| " + a["coin"] + " | " + a["source"] + " | " + str(a["counts"]["FACT"])
