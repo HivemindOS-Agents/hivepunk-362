@@ -1,0 +1,89 @@
+{
+  "step": "ceiling:d8e00adf-706e-4732-be9f-8562d78b14c4:16:1798029853121",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: bee-scouts has its three new issues for today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The agent read the repository, readme, CONTRIBUTING.md and existing issues via GET requests, but made no POST to create an issue on molly554/whiteboard-ai-tutor and ended with a skipped message instead of an issue URL.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": "OTHER",
+  "causeHash": "c03ba1ea5",
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 224,
+      "at": "2026-12-23T12:44:03.142Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/molly554/whiteboard-ai-tutor",
+      "status": 200,
+      "error": null,
+      "ms": 325,
+      "at": "2026-12-23T12:44:08.142Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/molly554/whiteboard-ai-tutor/readme",
+      "status": 200,
+      "error": null,
+      "ms": 203,
+      "at": "2026-12-23T12:44:09.142Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/molly554/whiteboard-ai-tutor/contents/CONTRIBUTING.md",
+      "status": 200,
+      "error": null,
+      "ms": 214,
+      "at": "2026-12-23T12:44:10.142Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/molly554/whiteboard-ai-tutor/issues",
+      "status": 200,
+      "error": null,
+      "ms": 378,
+      "at": "2026-12-23T12:44:11.142Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/search/issues",
+      "status": 200,
+      "error": null,
+      "ms": 301,
+      "at": "2026-12-23T12:44:12.142Z"
+    }
+  ],
+  "at": "2026-12-23T12:44:18.005Z",
+  "compared": [],
+  "judgeRunId": "run-judge:362:ceiling-d8e00adf-706e-4732-be9f-8562d78b14c4-16-1798029853121:2026-12-23T12:44:18.005Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
