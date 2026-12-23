@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "362",
-  "at": "2026-12-22T00:02:35.760Z",
+  "at": "2026-12-23T00:01:08.888Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -62,7 +62,7 @@
       "name": "unknown_cost_as_zero",
       "severity": "report",
       "subject": "ARTIFACTS.md",
-      "detail": "4 lines say $0.00 for a cost that was not priced.",
+      "detail": "5 lines say $0.00 for a cost that was not priced.",
       "evidence": [
         "https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/ARTIFACTS.md"
       ],
@@ -74,12 +74,12 @@
       "name": "owner_handoff",
       "severity": "report",
       "subject": "its steps",
-      "detail": "6 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"json; left for owner: confirm logged HivemindOS self-test passes, then add ARTIFACTS entry\".",
+      "detail": "8 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"md entry added; left for owner: confirm logged HivemindOS self-test passes\".",
       "evidence": [
-        "step 2026-12-21T13:46Z",
-        "step 2026-12-21T13:12Z",
-        "step 2026-12-21T12:04Z",
-        "step 2026-12-21T11:30Z"
+        "step 2026-12-22T02:06Z",
+        "step 2026-12-22T01:32Z",
+        "step 2026-12-22T00:21Z",
+        "step 2026-12-21T13:46Z"
       ],
       "firstSeen": "2026-12-21T00:06:10.629Z"
     },
@@ -89,13 +89,13 @@
       "name": "zero_output_ceiling",
       "severity": "repair",
       "subject": "planning",
-      "detail": "2 build steps stopped by the zero-output ceiling, newest 2026-12-21T05:48:53.128Z: stopped: no output: $0.259 over 4 model calls on this proposal step with nothing saved (the ceiling is $0.25); it moves on to its next step",
+      "detail": "3 build steps stopped by the zero-output ceiling, newest 2026-12-22T05:58:37.903Z: stopped: no output: $0.294 over 13 model calls on this proposal step with nothing saved (the ceiling is $0.25); it moves on to its next step",
       "evidence": [],
       "firstSeen": "2026-12-22T00:02:35.760Z"
     }
   ],
   "notSeenAgain": [],
   "said": "4 found",
-  "requests": 18,
-  "elapsedMs": 3611
+  "requests": 25,
+  "elapsedMs": 11334
 }
