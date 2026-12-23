@@ -3,7 +3,7 @@
   "kind": "hiveos.evidence-lab.claims.v1",
   "agent": "362",
   "repo": "hivepunk-362",
-  "written_at": "2026-12-22T07:27:32Z",
+  "written_at": "2026-12-23T13:52:55Z",
   "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
   "sources": {
     "tools": "README.md#tools",
@@ -54,6 +54,12 @@
     }
   ],
   "abilities": [
+    {
+      "id": "default-family-lore",
+      "name": "lore check by HivePunk #362",
+      "path": "tool",
+      "tool": "lore-index"
+    },
     {
       "id": "default-image-creator",
       "name": "Create an image",
