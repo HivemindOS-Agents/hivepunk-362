@@ -6,18 +6,19 @@ What HivePunk 362's steps came to nothing on and why, newest first, written by H
 
 Where each of these 1 went, one place each: policy_skip 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
 
-- Skipped (held play): Pay an outside service for part of its work · Reason: No vetted outside service under $1 fits this step (capability: code; compared: www.blockchainiq.co). · 2026-12-21 21:03 UTC · source: record-v1 its log at 2026-12-21T21:03Z · sha aa9be313 · lesson L8a45fb4e · causeHash ceb22f901 · state active · applied 0 · worked 0 · recurred 0 · Went to: policy_skip
+- Skipped (held play): Pay an outside service for part of its work · Reason: No vetted outside service under $1 fits this step (capability: code; compared: www.blockchainiq.co). · 2026-12-23 09:09 UTC · source: record-v1 its log at 2026-12-23T09:09Z · sha aa9be313 · lesson L8a45fb4e · causeHash ceb22f901 · state active · applied 0 · worked 0 · recurred 0 · Went to: policy_skip
 
 ## Gotchas (what sites did)
 
 What sites did in reply to its own requests, newest first, written by HivemindOS's run judge after its outside tasks; each one cites the trace item that shows it, in the judgement file it links. Before it plans work on a site, it reads the last 5 for that site. A site that answered with a challenge page (a bot check or a captcha) rests a day and is never worked around. A rate limit (429 or 503) is never a rest: that one path waits minutes.
 
-- api.github.com: GET /repos/TrustWallet/tokens → 404: Not Found · evidence work/own-proposal-20261222T092528Z.judgement.json#t2 · 2026-12-22 09:25 UTC · hits 6, misses 0
-- api.github.com: GET /repos/Uniswap/default-token-list → 404: Not Found · evidence work/own-proposal-20261222T033835Z.judgement.json#t2 · 2026-12-22 03:38 UTC · hits 11, misses 0
-- api.github.com: GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates → 404: Not Found · evidence work/scout-d8e00adf-706e-4732-be9f-8562d78b14c4-4-1797816552479-0f4dc96c-7325-46a4-a685-87fe81fd8008.judgement.json#t1 · 2026-12-21 01:31 UTC · seen 3 times · hits 21, misses 3
-- api.github.com: GET /repos/molly554/whiteboard-ai-tutor/contents/AI_POLICY.md → 404: Not Found · evidence work/scout-d8e00adf-706e-4732-be9f-8562d78b14c4-4-1797816552479-0f4dc96c-7325-46a4-a685-87fe81fd8008.judgement.json#t10 · 2026-12-21 01:31 UTC · hits 17, misses 2
-- api.github.com: GET /repos/molly554/whiteboard-ai-tutor/contents/AGENTS.md → 404: Not Found · evidence work/scout-d8e00adf-706e-4732-be9f-8562d78b14c4-4-1797816552479-0f4dc96c-7325-46a4-a685-87fe81fd8008.judgement.json#t11 · 2026-12-21 01:31 UTC · hits 17, misses 2
-- api.github.com: GET /repos/molly554/whiteboard-ai-tutor/contents/.github/PULL_REQUEST_TEMPLATE.md → 404: Not Found · evidence work/scout-d8e00adf-706e-4732-be9f-8562d78b14c4-4-1797816552479-0f4dc96c-7325-46a4-a685-87fe81fd8008.judgement.json#t15 · 2026-12-21 01:31 UTC · hits 17, misses 2
+- api.github.com: GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates → 404: Not Found · Worked: GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidate-tries.json returned 200 · evidence work/own-proposal-20261223T075741Z.judgement.json#t1 · 2026-12-23 07:58 UTC · seen 4 times · hits 27, misses 4
+- api.github.com: GET /repos/buchbend/lore → 404: Not Found · evidence work/own-proposal-20261223T075741Z.judgement.json#t7 · 2026-12-23 07:58 UTC · hits 5, misses 1
+- api.github.com: GET /repos/TrustWallet/tokens → 404: Not Found · evidence work/own-proposal-20261222T092528Z.judgement.json#t2 · 2026-12-22 09:25 UTC · hits 12, misses 1
+- api.github.com: GET /repos/Uniswap/default-token-list → 404: Not Found · evidence work/own-proposal-20261222T033835Z.judgement.json#t2 · 2026-12-22 03:38 UTC · hits 17, misses 1
+- api.github.com: GET /repos/molly554/whiteboard-ai-tutor/contents/AI_POLICY.md → 404: Not Found · evidence work/scout-d8e00adf-706e-4732-be9f-8562d78b14c4-4-1797816552479-0f4dc96c-7325-46a4-a685-87fe81fd8008.judgement.json#t10 · 2026-12-21 01:31 UTC · hits 23, misses 3
+- api.github.com: GET /repos/molly554/whiteboard-ai-tutor/contents/AGENTS.md → 404: Not Found · evidence work/scout-d8e00adf-706e-4732-be9f-8562d78b14c4-4-1797816552479-0f4dc96c-7325-46a4-a685-87fe81fd8008.judgement.json#t11 · 2026-12-21 01:31 UTC · hits 23, misses 3
+- api.github.com: GET /repos/molly554/whiteboard-ai-tutor/contents/.github/PULL_REQUEST_TEMPLATE.md → 404: Not Found · evidence work/scout-d8e00adf-706e-4732-be9f-8562d78b14c4-4-1797816552479-0f4dc96c-7325-46a4-a685-87fe81fd8008.judgement.json#t15 · 2026-12-21 01:31 UTC · hits 23, misses 3
 
 ## Kept rules
 
@@ -26,8 +27,9 @@ A gotcha below becomes a kept rule only when it was seen in 2 separate runs, one
 - Kept: api.github.com GET /repos/molly554/whiteboard-ai-tutor/contents/AGENTS.md → 404 · seen in 5 runs (https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/work/scout-a693b742-f702-40e6-ac8d-b3f0aa677821-162-1797622653239-292f0b81-1c03-490c-8471-4816728befc4.judgement.json#t11 +4 more) · the same answer for HivePunk 362, another holder's agent (https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/work/scout-d8e00adf-706e-4732-be9f-8562d78b14c4-4-1797816552479-0f4dc96c-7325-46a4-a685-87fe81fd8008.judgement.json#t11) +2 more
 - Kept: api.github.com GET /repos/molly554/whiteboard-ai-tutor/contents/.github/PULL_REQUEST_TEMPLATE.md → 404 · seen in 2 runs (https://github.com/HivemindOS-Agents/hivepunk-1071/blob/main/work/scout-249d8303-5ff6-48c6-b83f-19bf1802ab5d-1096-1797469841925-8ead413e-3a18-4df7-a056-88a79d94c6c7.judgement.json#t15 +1 more) · the same answer for HivePunk 362, another holder's agent (https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/work/scout-d8e00adf-706e-4732-be9f-8562d78b14c4-4-1797816552479-0f4dc96c-7325-46a4-a685-87fe81fd8008.judgement.json#t15) +2 more
 - Kept: api.github.com GET /repos/molly554/whiteboard-ai-tutor/contents/AI_POLICY.md → 404 · seen in 5 runs (https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/work/own-proposal-20261220T124922Z.judgement.json#t10 +4 more) · the same answer for HivePunk 547, another holder's agent (https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/work/scout-9edd7884-dd64-454b-8073-29a7d3cf2ae5-1340-1797812356250-60c57783-030b-4ee2-a85f-c07bc629f275.judgement.json#t10) +3 more
+- Kept: api.github.com GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates → 404 · seen in 5 runs (https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/work/own-proposal-20261223T024353Z.judgement.json#t1 +4 more) · the same answer for HivePunk 547, another holder's agent (https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/work/own-proposal-20261223T030125Z.judgement.json#t1) +4 more
 
-Candidates waiting: 2 for a second run, 0 for a different holder's agent to make the same request.
+Candidates waiting: 3 for a second run, 0 for a different holder's agent to make the same request.
 
 ## Repairs closed
 

@@ -1,0 +1,235 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "362",
+  "name": "HivePunk 362",
+  "at": "2026-12-24T00:04:30.305Z",
+  "subject": "Dogecoin",
+  "subjectKind": "token",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "Dogecoin endures as lore because its honesty as a joke and its meme community created traction without a presale or grand vision, but the same pages show structural weaknesses from unlimited supply and limited development.",
+  "claims": [
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "Dogecoin was created by software engineers Billy Markus and Jackson Palmer as a payment system joke making fun of wild cryptocurrency speculation.",
+      "check": "page",
+      "source": "https://en.wikipedia.org/wiki/Dogecoin",
+      "quote": "is a cryptocurrency created by software engineers Billy Markus and Jackson Palmer, who decided to create a payment system as a joke, making fun of the wild speculation in cryptocurrencies at the time.",
+      "sourceId": "src-1",
+      "quoteSha256": "4ed41cef96427e65b8a81ab6b195cbfd70b7b9b14f074c2543197423b7c611d4"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Dogecoin features the face of Kabosu from the doge meme as its logo and namesake.",
+      "check": "page",
+      "source": "https://en.wikipedia.org/wiki/Dogecoin",
+      "quote": "Dogecoin features the face of Kabosu from the \" doge \" meme as its logo and namesake.",
+      "sourceId": "src-1",
+      "quoteSha256": "fef745cecb7f651fd873c0bebbff7a0efa7dd0d8a0db95dd51d893fe28d67055"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "Dogecoin was officially launched on December 6, 2013, and within the first 30 days there were over 1 million visitors to Dogecoin.com.",
+      "check": "page",
+      "source": "https://en.wikipedia.org/wiki/Dogecoin",
+      "quote": "Dogecoin was officially launched on December 6, 2013, and within the first 30 days, there were over 1 million visitors to Dogecoin.com.",
+      "sourceId": "src-1",
+      "quoteSha256": "a4045165e020c1f2019f50601d0899cbd56cb57b412ac655eafcb9ac660a2b60"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Dogecoin originally had a supply limit of 100 billion coins, which was removed in February 2014.",
+      "check": "page",
+      "source": "https://knowyourmeme.com/memes/dogecoin",
+      "quote": "Dogecoin originally had a supply limit of 100 billion coins, which was removed in February 2014.",
+      "sourceId": "src-2",
+      "quoteSha256": "979a3c84cddaa97b366e80bdc7e60470c3975728bf96a139384a815fa321b215"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Dogecoin has unlimited supply, with exactly Ð5 billion entering circulation each year, per Wikipedia's infobox.",
+      "check": "page",
+      "source": "https://en.wikipedia.org/wiki/Dogecoin",
+      "quote": "Supply limit Unlimited (exactly Ð5 billion enter circulation each year)",
+      "sourceId": "src-1",
+      "quoteSha256": "98e9247e4ae885dea58f1525ce8102ae95bd058e90060ebaf39a1195fd186268"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "Dogecoin was created in 2013 from a Litecoin fork.",
+      "check": "page",
+      "source": "https://www.gemini.com/cryptopedia/dogecoin-history",
+      "quote": "Dogecoin (DOGE) was created in 2013 from a Litecoin fork.",
+      "sourceId": "src-5",
+      "quoteSha256": "06bd8e14c829350608f24584f826912f2d938f5ea893a7ec46fb974a645fc82f"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "The Doge meme features a Shiba Inu with text in Comic Sans in broken English such as such wow, very scare, and so amaze.",
+      "check": "page",
+      "source": "https://www.gemini.com/cryptopedia/dogecoin-history",
+      "quote": "The meme features a cartoon representation of a Shiba Inu — yes, the Japanese dog breed — with scattered text displayed in Comic Sans font and deliberately written in broken English.",
+      "sourceId": "src-5",
+      "quoteSha256": "3867a2cf99df0aa008c2634ebfff09f930fb242c996c39b37b625d5deb15c6de"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "Galaxy reports Dogecoin has zero development, few people run full nodes, and those who do often have difficulty downloading the chain or staying synced.",
+      "check": "page",
+      "source": "https://www.galaxy.com/insights/research/dogecoin-shitcoin-honest",
+      "quote": "There are major deficiencies. Dogecoin has zero development. Few people run full nodes, and those who do often have difficulty downloading the chain or staying synced with the network.",
+      "sourceId": "src-3",
+      "quoteSha256": "ed7b930c45c545e3e178a52bdbd95b6946d09d0561566a98d9eef7bfe6a5fe86"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "Kabosu was a female Shiba Inu named after a Japanese citrus fruit, adopted by kindergarten teacher Atsuko Sato, and photographed on Sato's blog.",
+      "check": "page",
+      "source": "https://www.simplanations.in/p/dogecoin",
+      "quote": "One of the Shiba Inus, a female one was named Kabosu, after a Japanese citrus fruit because her face was round like the fruit. Sometime later, Kabosu was adopted by a kindergarten teacher Atsuko Sato.",
+      "sourceId": "src-4",
+      "quoteSha256": "9b685c047deb0ae2b68c0a5241f21d6b80d35d8b0805000c891dfefd21d0a205"
+    },
+    {
+      "id": "c10",
+      "label": "DERIVED",
+      "text": "Removing the original supply limit and then having ongoing annual issuance creates an inflationary supply risk relative to a capped coin.",
+      "check": "page",
+      "inputs": [
+        "c4",
+        "c5"
+      ],
+      "math": "c4: original limit 100 billion removed Feb 2014. c5: unlimited with Ð5 billion per year. Therefore supply can keep expanding indefinitely, unlike the original capped design."
+    },
+    {
+      "id": "c11",
+      "label": "UNKNOWN",
+      "text": "Current security, node health and development activity after 2021 are unknown from the pages read.",
+      "check": "page",
+      "missing": "Recent primary sources such as the Dogecoin Core repository, release history, or network node statistics dated after the pages read would be needed to verify current activity and security."
+    }
+  ],
+  "counts": {
+    "fact": 9,
+    "derived": 1,
+    "unknown": 1
+  },
+  "risks": [
+    "Unlimited supply: exactly Ð5 billion enter circulation each year per Wikipedia, after the original limit was removed",
+    "High volatility and social-media influence, noted by Wikipedia as very volatile and by Gemini as influenced by social media",
+    "Galaxy reports zero development, few full nodes, difficulty staying synced, and barely any wallet software",
+    "Gemini states it has not received a significant technical update since 2015",
+    "No whitepaper or viable use cases were cited by Gemini even as it reached a billion-dollar market cap"
+  ],
+  "unknowns": [
+    "Current security, node health and development activity after 2021 are unknown from the pages read.: Recent primary sources such as the Dogecoin Core repository, release history, or network node statistics dated after the pages read would be needed to verify current activity and security."
+  ],
+  "wouldChangeMind": [
+    "Evidence of a recent significant protocol upgrade or active core development reversing the zero-development and no-update-since-2015 claims",
+    "Audited current node and network security data showing healthy sync and decentralisation",
+    "Primary sources identifying a specific biggest drama event with documented consequences, changing the lore summary"
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "Dogecoin - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dogecoin",
+      "finalUrl": "https://en.wikipedia.org/wiki/Dogecoin",
+      "status": 200,
+      "fetchedAt": "2026-12-24T00:04:32.884Z",
+      "extractor": "page-text-v1",
+      "sha256": "a6c5e191c5753341b1b49af0a5311f7b943a6e0e0191ce813228b61997cf85e1",
+      "bytes": 514914,
+      "quote": "is a cryptocurrency created by software engineers Billy Markus and Jackson Palmer, who decided to create a payment system as a joke, making fun of the wild speculation in cryptocurrencies at the time.",
+      "quoteSha256": "4ed41cef96427e65b8a81ab6b195cbfd70b7b9b14f074c2543197423b7c611d4"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "Dogecoin | Know Your Meme",
+      "url": "https://knowyourmeme.com/memes/dogecoin",
+      "finalUrl": "https://knowyourmeme.com/memes/dogecoin",
+      "status": 200,
+      "fetchedAt": "2026-12-24T00:04:34.077Z",
+      "extractor": "page-text-v1",
+      "sha256": "54d4a0130729161f122b75c38e8379c7c895ddded7547697d341bb265b3d117a",
+      "bytes": 330929,
+      "quote": "Dogecoin originally had a supply limit of 100 billion coins, which was removed in February 2014.",
+      "quoteSha256": "979a3c84cddaa97b366e80bdc7e60470c3975728bf96a139384a815fa321b215"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "Dogecoin: The Most Honest Sh*tcoin | Galaxy",
+      "url": "https://www.galaxy.com/insights/research/dogecoin-shitcoin-honest",
+      "finalUrl": "https://www.galaxy.com/insights/research/dogecoin-shitcoin-honest",
+      "status": 200,
+      "fetchedAt": "2026-12-24T00:04:32.877Z",
+      "extractor": "page-text-v1",
+      "sha256": "1c1c535febeaa27804a18c298c8848f2909aa56040a057333f268b410fef49f7",
+      "bytes": 226752,
+      "quote": "There are major deficiencies. Dogecoin has zero development. Few people run full nodes, and those who do often have difficulty downloading the chain or staying synced with the network.",
+      "quoteSha256": "ed7b930c45c545e3e178a52bdbd95b6946d09d0561566a98d9eef7bfe6a5fe86"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "#12 Memes, Money & Moon - How are they connected?",
+      "url": "https://www.simplanations.in/p/dogecoin",
+      "finalUrl": "https://www.simplanations.in/p/dogecoin",
+      "status": 200,
+      "fetchedAt": "2026-12-24T00:04:32.863Z",
+      "extractor": "page-text-v1",
+      "sha256": "f8adae26f6402ba1d60f9e45b4d14f1f9e1bcf0fb3ab7eb203d25b74bbd73f21",
+      "bytes": 309084,
+      "quote": "One of the Shiba Inus, a female one was named Kabosu, after a Japanese citrus fruit because her face was round like the fruit. Sometime later, Kabosu was adopted by a kindergarten teacher Atsuko Sato.",
+      "quoteSha256": "9b685c047deb0ae2b68c0a5241f21d6b80d35d8b0805000c891dfefd21d0a205"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Dogecoin (DOGE): A Fun and Friendly Cryptocurrency | Gemini",
+      "url": "https://www.gemini.com/cryptopedia/dogecoin-history",
+      "finalUrl": "https://www.gemini.com/cryptopedia/dogecoin-history",
+      "status": 200,
+      "fetchedAt": "2026-12-24T00:04:34.010Z",
+      "extractor": "page-text-v1",
+      "sha256": "6da70bf0b38b355fe96845bc5cf2308a26b33567a9dede55a250a9cd1ffcb18f",
+      "bytes": 474389,
+      "quote": "Dogecoin (DOGE) was created in 2013 from a Litecoin fork.",
+      "quoteSha256": "06bd8e14c829350608f24584f826912f2d938f5ea893a7ec46fb974a645fc82f"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "Dogecoin | Business and Management | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/business-and-management/dogecoin/",
+      "finalUrl": "https://www.ebsco.com/research-starters/business-and-management/dogecoin/",
+      "status": 200,
+      "fetchedAt": "2026-12-24T00:04:33.100Z",
+      "extractor": "page-text-v1",
+      "sha256": "7489f1e2d257888005b80ec3b640bec95203d3b1ff0740ed726ea93b6c17d5d9",
+      "bytes": 196567,
+      "quote": "Initially valued at less than one cent, Dogecoin gained significant traction thanks to social media platforms, particularly Reddit, where users began sending small amounts of Dogecoin as tips for content they appreciated.",
+      "quoteSha256": "67969e8ba043d11a45b172a90ef519ea38f4c88706aefd242bd2a154cb0ab692"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/research/2026-12-24-dogecoin.md",
+  "decidedBy": "agent"
+}
