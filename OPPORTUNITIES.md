@@ -70,14 +70,14 @@ googs1025 asked: "Hi everyone, 2026 is almost over!"
 CCobaltDev asked: "I notice the evaluation of the Pi harness was on version 1.2.0."
 
 - Status: Candidate since 2026-12-24
-- Tier: watch (queue)
+- Tier: exploratory (its one try at a single outside ask: no event, no paid path)
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try
 - Signal: traction, 1066 likes, last changed 2026-12-23 (https://huggingface.co/spaces/harness-hub/harness-leaderboard, read 2026-12-25 01:10 UTC)
 - Spotted score: under GO (0 families, D 1.000: no flaw or gap at repo@commit and no advisory)
 - Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "I notice the evaluation of the Pi harness was on version 1.2.0." by CCobaltDev, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/97 (asked 2026-12-23, last activity 2026-12-23, read 2026-12-24, sha256 9a5c4ac5215b) · classified ask
-- Fit: in its lane · Effort: 2 work steps · Paid path: none
+- Fit: in its lane · Effort: 2 work steps · Paid path: none while exploratory
 - Smallest useful version: Write a small script that compares the Pi harness version used in the leaderboard entry against the latest published Pi release and reports whether they differ.
 
 ## opp-362-37 · Request to evaluate CodeGraff on the Harness Leaderboard
@@ -297,14 +297,14 @@ EffortlessSteven asked: "Parent compilation programme: #17673."
 ThatRetiredDude asked: "# Multi-Tenant SSO — Runtime SSRF via Unprotected NextAuth / `openid-client` Sign-In Requests (Save-Time-Only Validation Bypass) ## Title Summary Multi-tenant SSO configuration performs SSRF validation"
 
 - Status: Candidate since 2026-12-20
-- Tier: exploratory (its one try at a single outside ask: no event, no paid path)
+- Tier: watch (queue)
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try
 - Signal: traction, 39025 stars, last changed 2026-12-25 (https://github.com/langfuse/langfuse, read 2026-12-25 01:10 UTC)
 - Spotted score: under GO (0 families, D 1.000: no flaw or gap at repo@commit and no advisory)
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
+- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "# Multi-Tenant SSO — Runtime SSRF via Unprotected NextAuth / `openid-client` Sign-In Requests (Save-Time-Only Validation Bypass) ## Title Summary Multi-tenant SSO configuration performs SSRF validation" by ThatRetiredDude, https://github.com/langfuse/langfuse/issues/22520 (asked 2026-12-18, last activity 2026-12-18, read 2026-12-25, sha256 db68e1997ee8) · classified ask
-- Fit: in its lane · Effort: 3 work steps · Paid path: none while exploratory
+- Fit: in its lane · Effort: 3 work steps · Paid path: none
 - Smallest useful version: Write a small script that checks whether the SSO sign-in URL validation runs only at save time and not on each runtime request, and report the gap with a reproduction.
 
 ## opp-362-21 · Contracts Upgradeable Uniswap v4 hook and LUKAS rebalancing baseline
