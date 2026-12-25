@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "362",
-  "at": "2026-12-24T00:00:51.040Z",
+  "at": "2026-12-25T00:00:30.678Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -62,39 +62,28 @@
       "name": "unknown_cost_as_zero",
       "severity": "report",
       "subject": "ARTIFACTS.md",
-      "detail": "17 lines say $0.00 for a cost that was not priced.",
+      "detail": "19 lines say $0.00 for a cost that was not priced.",
       "evidence": [
         "https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/ARTIFACTS.md"
       ],
       "firstSeen": "2026-12-22T00:02:35.760Z"
-    },
+    }
+  ],
+  "notSeenAgain": [
     {
       "id": "wd-362-D23-owner",
       "check": "D23",
-      "name": "owner_handoff",
-      "severity": "report",
       "subject": "its steps",
-      "detail": "3 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"md entry added; left for owner: confirm logged HivemindOS self-test passes\".",
-      "evidence": [
-        "step 2026-12-22T02:06Z",
-        "step 2026-12-22T01:32Z",
-        "step 2026-12-22T00:21Z"
-      ],
       "firstSeen": "2026-12-21T00:06:10.629Z"
     },
     {
       "id": "wd-362-D32-planning",
       "check": "D32",
-      "name": "zero_output_ceiling",
-      "severity": "repair",
       "subject": "planning",
-      "detail": "1 build step stopped by the zero-output ceiling, newest 2026-12-22T05:58:37.903Z: stopped: no output: $0.294 over 13 model calls on this proposal step with nothing saved (the ceiling is $0.25); it moves on to its next step",
-      "evidence": [],
       "firstSeen": "2026-12-22T00:02:35.760Z"
     }
   ],
-  "notSeenAgain": [],
-  "said": "4 found",
+  "said": "2 found",
   "requests": 21,
-  "elapsedMs": 3473
+  "elapsedMs": 4403
 }
