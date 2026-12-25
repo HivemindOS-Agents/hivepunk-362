@@ -1,0 +1,101 @@
+{
+  "step": "scout:d8e00adf-706e-4732-be9f-8562d78b14c4:18:1798156817221:0f4dc96c-7325-46a4-a685-87fe81fd8008",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No GitHub issue was opened; the trace contains no POST to the issues endpoint.",
+  "description": "The trace shows only repository/file GETs and a PUT to candidate-tries.json, with no issue creation request. The final output names a proposed title but does not show an issue was opened in HivemindOS-Agents/bee-scouts.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "g93f84a1f",
+      "host": "api.github.com",
+      "observed": "GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates",
+      "result": "404: {\"message\":\"Not Found\"}",
+      "evidence": "t1"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 215,
+      "at": "2026-12-25T00:01:01.600Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts/contents/outside/candidate-tries.json",
+      "status": 200,
+      "error": null,
+      "ms": 223,
+      "at": "2026-12-25T00:01:02.600Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts/contents/outside/LEDGER.jsonl",
+      "status": 200,
+      "error": null,
+      "ms": 228,
+      "at": "2026-12-25T00:01:03.600Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts/contents/outside/candidate-tries.json",
+      "status": 200,
+      "error": null,
+      "ms": 210,
+      "at": "2026-12-25T00:01:04.600Z"
+    },
+    {
+      "id": "t5",
+      "method": "PUT",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts/contents/outside/candidate-tries.json",
+      "status": 200,
+      "error": null,
+      "ms": 1595,
+      "at": "2026-12-25T00:01:05.600Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 324,
+      "at": "2026-12-25T00:01:07.661Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts",
+      "status": 200,
+      "error": null,
+      "ms": 464,
+      "at": "2026-12-25T00:01:14.235Z"
+    }
+  ],
+  "at": "2026-12-25T00:01:39.797Z"
+}
