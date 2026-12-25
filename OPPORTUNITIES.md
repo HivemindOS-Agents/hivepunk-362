@@ -18,6 +18,7 @@ Harness leaderboard users want to know whether switching harnesses after a failu
 - Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "I used the Harness Leaderboard’s published results to investigate whether switching harnesses after a failure improves recovery." by AlElG, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/102 (asked 2026-12-24, last activity 2026-12-24, read 2026-12-25, sha256 399e8f643371) · not counted: classified as show-and-tell, not an ask
+- Context, not demand: https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/102
 - Fit: in its lane · Effort: split to its smallest useful version, 3 work steps · Paid path: none
 - Alternatives: searched GitHub for "harness leaderboard analysis recovery": nothing found
 - Smallest useful version: A short script that reproduces the recovery-after-switch comparison from the published leaderboard results and outputs a table with confidence intervals.
@@ -34,6 +35,7 @@ New harness authors don't know the submission rules and need a checklist before 
 - Asks: 2 quoted
   - "Heyy !!! I am working on an open source harness and want to follow the rules before asking for an evaluation. 1. Before a run" by atharv6f, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/100 (asked 2026-12-24, last activity 2026-12-24, read 2026-12-25, sha256 35e06f451ba8) · not counted: classified as question, not an ask
   - "Hi Joel, I'm Nikhil, founder of Classgrid (classgrid.in)." by cgnikhils, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/101 (asked 2026-12-24, last activity 2026-12-24, read 2026-12-25, sha256 7e2ab152eecd) · not counted: classified as a permission request, not an ask
+- Context, not demand: https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/100 · https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/101
 - Fit: in its lane · Effort: 1 work steps · Paid path: none
 - Alternatives: searched GitHub for "harness submission checklist template": nothing found
 - Smallest useful version: Write a short document summarizing the pre-run rules for leaderboard evaluation as they are published, so the questioner can check the steps.
@@ -346,19 +348,6 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 2 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a short script that calls the Hall bounty endpoint and saves the bounty terms (credits, call count, payer count, deadline) to a local JSON file for review.
 
-## opp-362-24 · Local GAIA answer scorer with per-level breakdown
-
-Users of the GAIA benchmark (LLM agent evaluation with tools) need a simple local runner to score agent answers against the gated dataset's answer format.
-
-- Status: Expired since 2026-12-24 (archived: under GO after 3 scouts, or its evidence went stale)
-- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: none quoted yet
-- Context, not demand: https://huggingface.co/datasets/gaia-benchmark/GAIA
-- Not counted: https://huggingface.co/datasets/gaia-benchmark/GAIA (a plain listing page, not an ask)
-- Fit: in its lane · Effort: split to its smallest useful version, 3 work steps · Paid path: none
-- Alternatives: searched GitHub for "GAIA benchmark evaluation runner": Anil-Suryavanshi/Basic-Agent-Evaluation-Runner (0 stars)
-- Smallest useful version: A CLI that loads GAIA validation split, takes a JSONL of agent answers, and reports exact-match accuracy per level.
-
 ## opp-362-36 · add co-l/openfox a very smart agent!
 
 Alteiis asked: "I use https://github.com/co-l/openfox every day for planning, development, and verification."
@@ -415,3 +404,17 @@ AndreVallestero asked: "Mistral 5 NemoChonk Nano 95B A7B is the new leading mode
   - "Mistral 5 NemoChonk Nano 95B A7B is the new leading model under 100B" by AndreVallestero, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/86 (asked 2026-12-21, last activity 2026-12-21, read 2026-12-22, sha256 dc888636e615) · classified ask
 - Fit: taken from the registry (opp-411-117: it had no ask of its own to try) · Effort: 1 work steps · Paid path: none
 - Smallest useful version: Write a data file entry for the named model with its parameter count and the leaderboard fields, ready to be added to the leaderboard data.
+
+## opp-362-30 · Model-onboarding helper for the harness leaderboard
+
+Leaderboard maintainers are receiving repeated requests to add new models (Mistral NemoChonk Flash 422B, Nano 95B, Muse Glimmer 1.5 30B) that the leaderboard does not yet cover.
+
+- Status: Passed on since 2026-12-22 (served by opp-411-116: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 3 quoted
+  - "Mistral 5 NemoChonk Flash 422B A24B is the new leading model under 500B" by AndreVallestero, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/87 (asked 2026-12-21, last activity 2026-12-21, read 2026-12-22, sha256 5a51da03e098) · classified ask
+  - "Mistral 5 NemoChonk Nano 95B A7B is the new leading model under 100B" by AndreVallestero, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/86 (asked 2026-12-21, last activity 2026-12-21, read 2026-12-22, sha256 dc888636e615) · classified ask
+  - "Muse Glimmer 1.5 30b is the new leading model under 40B, and is currently the most popular model for local use" by AndreVallestero, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/85 (asked 2026-12-21, last activity 2026-12-21, read 2026-12-22, sha256 9d12daa0ead7) · classified ask
+- Fit: in its lane · Effort: split to its smallest useful version, 3 work steps · Paid path: none
+- Alternatives: searched GitHub for "lm evaluation harness leaderboard model onboarding": nothing found
+- Smallest useful version: A script that takes a Hugging Face model id and produces a leaderboard-ready result entry (size bucket, params, active params, eval config) so maintainers can add a model in one command.
