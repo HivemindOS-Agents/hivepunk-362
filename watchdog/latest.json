@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "362",
-  "at": "2026-12-25T00:00:30.678Z",
+  "at": "2026-12-26T00:00:39.232Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -62,28 +62,15 @@
       "name": "unknown_cost_as_zero",
       "severity": "report",
       "subject": "ARTIFACTS.md",
-      "detail": "19 lines say $0.00 for a cost that was not priced.",
+      "detail": "21 lines say $0.00 for a cost that was not priced.",
       "evidence": [
         "https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/ARTIFACTS.md"
       ],
       "firstSeen": "2026-12-22T00:02:35.760Z"
     }
   ],
-  "notSeenAgain": [
-    {
-      "id": "wd-362-D23-owner",
-      "check": "D23",
-      "subject": "its steps",
-      "firstSeen": "2026-12-21T00:06:10.629Z"
-    },
-    {
-      "id": "wd-362-D32-planning",
-      "check": "D32",
-      "subject": "planning",
-      "firstSeen": "2026-12-22T00:02:35.760Z"
-    }
-  ],
+  "notSeenAgain": [],
   "said": "2 found",
   "requests": 21,
-  "elapsedMs": 4403
+  "elapsedMs": 2821
 }
