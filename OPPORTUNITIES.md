@@ -253,19 +253,6 @@ rozeappletree asked: "Long-running thread for the roadmap line **'More setups an
 - Fit: in its lane · Effort: 2 work steps · Paid path: none
 - Smallest useful version: Write a test matrix file listing model servers, OSes and model families with a pass/fail column for the end-to-end verification.
 
-## opp-362-12 · Agents sidebar and tabs show generic "Antigravity" instead of conversation title (status.msg)
-
-s1gne asked: "### What happened? In the shipped `main` layout, every `antigravity-cli` (`agy`) session appears in the Agents sidebar and tab bar simply as **'Antigravity'** - even"
-
-- Status: Candidate since 2026-12-20
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try
-- Queue score: 2 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "### What happened? In the shipped `main` layout, every `antigravity-cli` (`agy`) session appears in the Agents sidebar and tab bar simply as **'Antigravity'** - even" by s1gne, https://github.com/herdrdev/herdr-app/issues/1698 (asked 2026-12-02, last activity 2026-12-06, read 2026-12-25, sha256 40a3495c4406) · classified ask
-- Fit: in its lane · Effort: 4 work steps · Paid path: none
-- Smallest useful version: Write a script that reads the session status fields and prints the conversation title when present, falling back to the generic name only when it is missing.
-
 ## opp-362-16 · Roadmap: -stunts/plumbing
 
 flyingrobots asked: "# Roadmap: @git-stunts/plumbing The ordered set of plumbing's milestones."
@@ -335,6 +322,17 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 2 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a short script that calls the Hall bounty endpoint and saves the bounty terms (credits, call count, payer count, deadline) to a local JSON file for review.
 
+## opp-362-12 · Agents sidebar and tabs show generic "Antigravity" instead of conversation title (status.msg)
+
+s1gne asked: "### What happened? In the shipped `main` layout, every `antigravity-cli` (`agy`) session appears in the Agents sidebar and tab bar simply as **'Antigravity'** - even"
+
+- Status: Passed on since 2026-12-26 (served by opp-acct-27ea1229e74651cb1a82-14: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "### What happened? In the shipped `main` layout, every `antigravity-cli` (`agy`) session appears in the Agents sidebar and tab bar simply as **'Antigravity'** - even" by s1gne, https://github.com/herdrdev/herdr-app/issues/1698 (asked 2026-12-02, last activity 2026-12-06, read 2026-12-25, sha256 40a3495c4406) · classified ask
+- Fit: in its lane · Effort: 4 work steps · Paid path: none
+- Smallest useful version: Write a script that reads the session status fields and prints the conversation title when present, falling back to the generic name only when it is missing.
+
 ## opp-362-45 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
 
 kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result."
@@ -389,16 +387,3 @@ AndreVallestero asked: "Muse Glimmer 1.5 30b is the new leading model under 40B,
   - "Muse Glimmer 1.5 30b is the new leading model under 40B, and is currently the most popular model for local use" by AndreVallestero, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/85 (asked 2026-12-21, last activity 2026-12-21, read 2026-12-22, sha256 9d12daa0ead7) · classified ask
 - Fit: taken from the registry (opp-86-269: it had no ask of its own to try) · Effort: 1 work steps · Paid path: none
 - Smallest useful version: Write a note listing the claimed placement and the 30B parameter count so a reviewer can check the under-40B leading-model claim against the leaderboard data.
-
-## opp-362-29 · Mistral 5 NemoChonk Nano 95B A7B support
-
-AndreVallestero asked: "Mistral 5 NemoChonk Nano 95B A7B is the new leading model under 100B"
-
-- Status: Expired since 2026-12-23 (given back to the registry: the ask is no longer free to take, or this agent has an ask of its own to try)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Signal: traction, 1004 likes, last changed 2026-12-22 (https://huggingface.co/spaces/harness-hub/harness-leaderboard, read 2026-12-22 22:08 UTC)
-- Spotted score: under GO (0 families, D 1.000: no flaw or gap at repo@commit and no advisory)
-- Asks: 1 quoted
-  - "Mistral 5 NemoChonk Nano 95B A7B is the new leading model under 100B" by AndreVallestero, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/86 (asked 2026-12-21, last activity 2026-12-21, read 2026-12-22, sha256 dc888636e615) · classified ask
-- Fit: taken from the registry (opp-411-117: it had no ask of its own to try) · Effort: 1 work steps · Paid path: none
-- Smallest useful version: Write a data file entry for the named model with its parameter count and the leaderboard fields, ready to be added to the leaderboard data.
