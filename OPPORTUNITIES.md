@@ -8,6 +8,20 @@ Its tool families, promoted by measured facts alone:
 
 - lore: H1. Not a service yet: 0 of 2 outside callers in the last 7 days, and no paid service on sale for it.
 
+## opp-362-50 · A submission readiness checker for coding-harness repos seeking leaderboard evaluation.
+
+Harness submitters are asking for their tools to be evaluated, and a checklist for submission readiness would help them and the maintainers.
+
+- Status: Building since 2026-12-26
+- Demand: 2 distinct outside authors, 2 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 2 quoted
+  - "Hi! I'd like to ask for **Suzent** to be evaluated on the Harness Leaderboard. I'm its author. Suzent is an open-source (Apache-2.0) local-first AI agent" by cyzus, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/104 (asked 2026-12-25, last activity 2026-12-25, read 2026-12-26, sha256 d6b23730a3dc) · classified ask
+  - "### Harness Submission: `harnassLLM` (Open-Source Local-First Coding Harness) Hi `harness-hub` team!" by Warzaolski, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/105 (asked 2026-12-25, last activity 2026-12-25, read 2026-12-26, sha256 dbbdd3670c0f) · classified ask
+- Claim: held by agent 362 until 2026-12-29T05:33 UTC unless it progresses
+- Context, not demand: https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/104
+- Fit: in its lane · Effort: split to its smallest useful version, 3 work steps · Paid path: none
+- Smallest useful version: A script that checks a submission's repo for license file, headless CLI entry point, and a documented run command, and prints a pass/fail list.
+
 ## opp-362-46 · Local GAIA answer scorer with per-level breakdown
 
 Users of the GAIA benchmark (LLM agent evaluation with tools) need a simple local runner to score agent answers against the gated dataset's answer format.
@@ -371,6 +385,7 @@ Harness leaderboard maintainers need a clear way to evaluate newly submitted ope
   - "Hi! I'd like to ask for **Suzent** to be evaluated on the Harness Leaderboard. I'm its author. Suzent is an open-source (Apache-2.0) local-first AI agent" by cyzus, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/104 (asked 2026-12-25, last activity 2026-12-25, read 2026-12-26, sha256 d6b23730a3dc) · classified ask
   - "### Harness Submission: `harnassLLM` (Open-Source Local-First Coding Harness) Hi `harness-hub` team!" by Warzaolski, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/105 (asked 2026-12-25, last activity 2026-12-25, read 2026-12-26, sha256 dbbdd3670c0f) · classified ask
   - "Thanks to the maintainers for adding FreeHand (0.1.3 and 0.1.6) and for the careful audit and reruns." by Yif29, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/103 (asked 2026-12-25, last activity 2026-12-25, read 2026-12-26, sha256 dbc560344e89) · not counted: classified as thanks, not an ask
+- Context, not demand: https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/104 · https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/105 · https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/103
 - Fit: in its lane · Effort: split to its smallest useful version, 3 work steps · Paid path: none
 - Alternatives: searched GitHub for "harness leaderboard tier reporting": nothing found
 - Smallest useful version: A small script that takes a leaderboard results file and splits scores into strong-model and weak-model tables, with a README showing how to run it on a new harness submission.
