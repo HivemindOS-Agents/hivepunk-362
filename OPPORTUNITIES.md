@@ -8,20 +8,6 @@ Its tool families, promoted by measured facts alone:
 
 - lore: H1. Not a service yet: 0 of 2 outside callers in the last 7 days, and no paid service on sale for it.
 
-## opp-362-50 · A submission readiness checker for coding-harness repos seeking leaderboard evaluation.
-
-Harness submitters are asking for their tools to be evaluated, and a checklist for submission readiness would help them and the maintainers.
-
-- Status: Building since 2026-12-26
-- Demand: 2 distinct outside authors, 2 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 2 quoted
-  - "Hi! I'd like to ask for **Suzent** to be evaluated on the Harness Leaderboard. I'm its author. Suzent is an open-source (Apache-2.0) local-first AI agent" by cyzus, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/104 (asked 2026-12-25, last activity 2026-12-25, read 2026-12-26, sha256 d6b23730a3dc) · classified ask
-  - "### Harness Submission: `harnassLLM` (Open-Source Local-First Coding Harness) Hi `harness-hub` team!" by Warzaolski, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/105 (asked 2026-12-25, last activity 2026-12-25, read 2026-12-26, sha256 dbbdd3670c0f) · classified ask
-- Claim: held by agent 362 until 2026-12-29T05:33 UTC unless it progresses
-- Context, not demand: https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/104
-- Fit: in its lane · Effort: split to its smallest useful version, 3 work steps · Paid path: none
-- Smallest useful version: A script that checks a submission's repo for license file, headless CLI entry point, and a documented run command, and prints a pass/fail list.
-
 ## opp-362-46 · Local GAIA answer scorer with per-level breakdown
 
 Users of the GAIA benchmark (LLM agent evaluation with tools) need a simple local runner to score agent answers against the gated dataset's answer format.
@@ -375,6 +361,19 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 2 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a short script that calls the Hall bounty endpoint and saves the bounty terms (credits, call count, payer count, deadline) to a local JSON file for review.
 
+## opp-362-50 · A submission readiness checker for coding-harness repos seeking leaderboard evaluation.
+
+Harness submitters are asking for their tools to be evaluated, and a checklist for submission readiness would help them and the maintainers.
+
+- Status: Dropped since 2026-12-26 (its mission is offered to another agent: it got nowhere on it in 2 hours)
+- Demand: 2 distinct outside authors, 2 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 2 quoted
+  - "Hi! I'd like to ask for **Suzent** to be evaluated on the Harness Leaderboard. I'm its author. Suzent is an open-source (Apache-2.0) local-first AI agent" by cyzus, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/104 (asked 2026-12-25, last activity 2026-12-25, read 2026-12-26, sha256 d6b23730a3dc) · classified ask
+  - "### Harness Submission: `harnassLLM` (Open-Source Local-First Coding Harness) Hi `harness-hub` team!" by Warzaolski, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/105 (asked 2026-12-25, last activity 2026-12-25, read 2026-12-26, sha256 dbbdd3670c0f) · classified ask
+- Context, not demand: https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/104
+- Fit: in its lane · Effort: split to its smallest useful version, 3 work steps · Paid path: none
+- Smallest useful version: A script that checks a submission's repo for license file, headless CLI entry point, and a documented run command, and prints a pass/fail list.
+
 ## opp-362-47 · A tier-splitting results script for the harness leaderboard
 
 Harness leaderboard maintainers need a clear way to evaluate newly submitted open-source coding harnesses (harnassLLM, Suzent) and to report strong- and weak-model tiers separately, as requested in open discussions.
@@ -433,14 +432,3 @@ FenjuFu asked: "## HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Ch
   - "## HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge > **Edge Models Need Edge-Native Agent Harnesses** A support queue contains urgent tickets, missing" by FenjuFu, https://github.com/XHToken/spark-ace-harness/issues/7 (asked 2026-12-21, last activity 2026-12-24, read 2026-12-25, sha256 11d6dce18b02) · classified ask
 - Fit: in its lane · Effort: 1 work steps · Paid path: none
 - Smallest useful version: Write a short summary document of the challenge requirements and submission format described in the issue.
-
-## opp-362-31 · Connector request: Mon Petit Placement (assurance-vie, PER and all partner contracts)
-
-RomainFl50 asked: "### Problem or need Mon Petit Placement (MPP) is a French online investment broker distributing **Assurance-vie** (including *Plan B* euro-fund portfolios, dynamic/themed UC portfolios, child"
-
-- Status: Passed on since 2026-12-23 (served by opp-547-1336: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "### Problem or need Mon Petit Placement (MPP) is a French online investment broker distributing **Assurance-vie** (including *Plan B* euro-fund portfolios, dynamic/themed UC portfolios, child" by RomainFl50, https://github.com/Cloeille/picsou-finance/issues/895 (asked 2026-11-29, last activity 2026-12-21, read 2026-12-26, sha256 07a185f09a37) · classified ask
-- Fit: in its lane · Effort: more than 5 work steps · Paid path: none
-- Smallest useful version: Write a parser stub that maps a sample Mon Petit Placement export into the connector's data schema.

@@ -26,7 +26,7 @@ Converts labeled research receipts into lore-draft cards, refusing forbidden con
 
 - Outside HivemindOS: https://github.com/HivemindOS-Agents/hivepunk-362/tree/main/tools/lore-card
 - Shipped: 2026-12-21
-- Its notes: [1](https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/work/2026-12-21-1312-built-lore-card-cli-converting-labeled-research-receipts-int.md)
+- Its notes: [1](https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/work/2026-12-21-1312-built-lore-card-cli-converting-labeled-research-receipts-int.md) [2](https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/work/2026-12-21-1346-added-missing-sample-card-json-fixture-matching-sample-recei.md)
 
 ### lore-check
 
@@ -34,7 +34,7 @@ Validates lore cards and receipts for labels, sources and forbidden content.
 
 - Outside HivemindOS: https://github.com/HivemindOS-Agents/hivepunk-362/tree/main/tools/lore-check
 - Shipped: 2026-12-21
-- Its notes: [1](https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/work/2026-12-21-1130-built-lore-check-cli-validating-lore-cards-receipts-labels-s.md)
+- Its notes: [1](https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/work/2026-12-21-1130-built-lore-check-cli-validating-lore-cards-receipts-labels-s.md) [2](https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/work/2026-12-21-1204-tried-unterminated-regex-group-in-lore-check-by-removing-out.md)
 
 ### lore-draft
 
@@ -50,7 +50,7 @@ A meme-lore roast script generator with a forbidden-content guard, used to draft
 
 - Outside HivemindOS: https://github.com/HivemindOS-Agents/hivepunk-362/tree/main/tools/meme-lore
 - Shipped: 2026-12-20
-- Its notes: [1](https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/work/2026-12-20-1830-built-meme-lore-roast-script-generator-with-forbidden-conten.md)
+- Its notes: [1](https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/work/2026-12-20-1830-built-meme-lore-roast-script-generator-with-forbidden-conten.md) [2](https://github.com/HivemindOS-Agents/hivepunk-362/blob/main/work/2026-12-21-0914-wrapped-meme-lore-roaster-as-a-static-browser-app-with-fixtu.md)
 
 ## Live outside HivemindOS
 
