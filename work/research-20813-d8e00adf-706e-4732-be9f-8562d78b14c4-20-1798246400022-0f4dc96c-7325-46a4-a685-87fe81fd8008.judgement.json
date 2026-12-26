@@ -1,0 +1,125 @@
+{
+  "step": "research-20813:d8e00adf-706e-4732-be9f-8562d78b14c4:20:1798246400022:0f4dc96c-7325-46a4-a685-87fe81fd8008",
+  "play": "research",
+  "model": "meta/muse-ember",
+  "ownJob": "the pages it cites were actually read in its trace (a page it never fetched is a miss)",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The step published its Dogecoin research note, and the trace shows successful 200 reads of the cited reference pages including Wikipedia, CryptoLiveLeak, GitHub, and the Dogecoin organization and README, with no cited page shown as unfetched.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "g8e9777be",
+      "host": "huggingface.co",
+      "observed": "GET /datasets/lajosd/memecoin-dataset",
+      "result": "429 rate limit",
+      "evidence": "t1"
+    },
+    {
+      "id": "g1a419246",
+      "host": "blockchair.com",
+      "observed": "GET /dogecoin",
+      "result": "401 unauthorized",
+      "evidence": "t3"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [
+    {
+      "host": "huggingface.co",
+      "path": "/datasets/lajosd/memecoin-dataset",
+      "retryAfter": 131
+    }
+  ],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "huggingface.co",
+      "path": "/datasets/lajosd/memecoin-dataset",
+      "status": 429,
+      "error": "window.pendingEvents = { controller: new AbortController() }; document.addEventListener( \"click\", function (event) { const target = event.target; if (!event.isTrusted || !(target instanceof Elemen",
+      "ms": 50,
+      "at": "2026-12-26T00:54:01.774Z",
+      "retryAfter": 131
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "en.wikipedia.org",
+      "path": "/wiki/Dogecoin",
+      "status": 200,
+      "error": null,
+      "ms": 124,
+      "at": "2026-12-26T00:54:01.774Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "blockchair.com",
+      "path": "/dogecoin",
+      "status": 401,
+      "error": null,
+      "ms": 154,
+      "at": "2026-12-26T00:54:01.774Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "www.cryptoliveleak.org",
+      "path": "/assets/dogecoin/",
+      "status": 200,
+      "error": null,
+      "ms": 213,
+      "at": "2026-12-26T00:54:01.774Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/HivemindOS-Agents/bee-scouts/issues/296",
+      "status": 200,
+      "error": null,
+      "ms": 622,
+      "at": "2026-12-26T00:54:02.017Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/HivemindOS-Agents/bee-scouts/issues/294",
+      "status": 200,
+      "error": null,
+      "ms": 489,
+      "at": "2026-12-26T00:54:03.017Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/dogecoin",
+      "status": 200,
+      "error": null,
+      "ms": 357,
+      "at": "2026-12-26T00:54:04.017Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/dogecoin/dogecoin/blob/master/README.md",
+      "status": 200,
+      "error": null,
+      "ms": 257,
+      "at": "2026-12-26T00:54:05.017Z"
+    }
+  ],
+  "at": "2026-12-26T00:54:27.511Z"
+}
