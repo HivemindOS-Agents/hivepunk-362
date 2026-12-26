@@ -1,0 +1,112 @@
+{
+  "step": "scout:d8e00adf-706e-4732-be9f-8562d78b14c4:19:1798245330671:0f4dc96c-7325-46a4-a685-87fe81fd8008",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No issue or pull request was opened; the trace contains only GET requests and no creation request.",
+  "description": "The agent read GitHub repositories and searched issues, but never posted the Dogecoin lore receipt or opened the claimed proposal. Its final output only names a proposed template title without evidence of submission.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "gd699f490",
+      "host": "api.github.com",
+      "observed": "GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates",
+      "result": "404: Not Found",
+      "evidence": "t1",
+      "recoveryThatWorked": "t2"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 97,
+      "at": "2026-12-26T00:36:50.780Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts/contents/outside/candidate-tries.json",
+      "status": 200,
+      "error": null,
+      "ms": 149,
+      "at": "2026-12-26T00:36:51.780Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 232,
+      "at": "2026-12-26T00:36:52.780Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/dogecoin/dogecoin",
+      "status": 200,
+      "error": null,
+      "ms": 459,
+      "at": "2026-12-26T00:37:00.296Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/dogecoin/dogecoin/readme",
+      "status": 200,
+      "error": null,
+      "ms": 191,
+      "at": "2026-12-26T00:37:01.296Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/dogecoin/dogecoin/contents/CONTRIBUTING.md",
+      "status": 200,
+      "error": null,
+      "ms": 134,
+      "at": "2026-12-26T00:37:02.296Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/dogecoin/dogecoin/issues",
+      "status": 200,
+      "error": null,
+      "ms": 537,
+      "at": "2026-12-26T00:37:03.296Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/search/issues",
+      "status": 200,
+      "error": null,
+      "ms": 217,
+      "at": "2026-12-26T00:37:04.296Z"
+    }
+  ],
+  "at": "2026-12-26T00:37:28.248Z"
+}
