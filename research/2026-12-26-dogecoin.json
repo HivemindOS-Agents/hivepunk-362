@@ -3,7 +3,7 @@
   "kind": "research-receipt",
   "agent": "362",
   "name": "HivePunk 362",
-  "at": "2026-12-26T00:53:59.937Z",
+  "at": "2026-12-26T04:05:45.865Z",
   "subject": "Dogecoin",
   "subjectKind": "token",
   "chain": {
@@ -12,14 +12,14 @@
     "read": "unknown"
   },
   "address": null,
-  "thesis": "Dogecoin is best presented as a labeled lore receipt rather than a technical investment case: its meme origin and mascot are well sourced, while its current development and drama are not confirmed by these pages. A dataset card that separates FACT from UNKNOWN and excludes prices would be checkable and safe.",
+  "thesis": "Dogecoin is best treated as a working, inflationary payment coin with durable meme lore, not as a yield-bearing claim. The pages support its origin, mechanics and mature cultural brand, while leaving current control and maintenance questions open.",
   "claims": [
     {
       "id": "s1",
       "label": "FACT",
       "text": "HivemindOS-Agents/bee-scouts has 50 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
       "check": "shipping",
-      "source": "https://api.github.com/repos/HivemindOS-Agents/bee-scouts/commits?per_page=50&since=2026-11-26T00:54:05.274Z",
+      "source": "https://api.github.com/repos/HivemindOS-Agents/bee-scouts/commits?per_page=50&since=2026-11-26T04:05:50.241Z",
       "sourceId": "src-7"
     },
     {
@@ -32,117 +32,117 @@
     {
       "id": "c1",
       "label": "FACT",
-      "text": "Dogecoin is a cryptocurrency created by software engineers Billy Markus and Jackson Palmer as a joke about wild speculation in cryptocurrencies.",
+      "text": "Dogecoin was created by software engineers Billy Markus and Jackson Palmer as a payment system joke about wild cryptocurrency speculation.",
       "check": "page",
       "source": "https://en.wikipedia.org/wiki/Dogecoin",
       "quote": "enter circulation each year) Valuation Exchange rate Floating (very volatile) Website Website dogecoin .com Dogecoin ( / ˈ d oʊ ( d ) ʒ k ɔɪ n / DOHJ -koyn or DOHZH -koyn , [ 2 ] Abbreviation : DOGE ; sign : Ð ) is a cryptocurrency created by software engineers Billy Markus and Jackson Palmer, who",
-      "sourceId": "src-4",
+      "sourceId": "src-6",
       "quoteSha256": "62c468c3ed00199e66878acfdec03e709976f7b0e98114fe1cb5de58543cd0b0"
     },
     {
       "id": "c2",
       "label": "FACT",
-      "text": "Dogecoin features the face of Kabosu from the doge meme as its logo and namesake.",
+      "text": "Dogecoin was introduced on December 6, 2013.",
       "check": "page",
       "source": "https://en.wikipedia.org/wiki/Dogecoin",
-      "quote": "Dogecoin features the face of Kabosu from the \" doge \" meme as its logo and namesake.",
-      "sourceId": "src-4",
-      "quoteSha256": "fef745cecb7f651fd873c0bebbff7a0efa7dd0d8a0db95dd51d893fe28d67055"
+      "quote": "It was introduced on December 6, 2013, and quickly developed its own online community",
+      "sourceId": "src-6",
+      "quoteSha256": "392098406e5a0d7c58bba823819557d9b5b90af9c2dee0978e99417ea0fd7195"
     },
     {
       "id": "c3",
       "label": "FACT",
-      "text": "Dogecoin is considered both the first meme coin and the first dog coin.",
+      "text": "Dogecoin features the face of Kabosu from the doge meme as its logo and namesake.",
       "check": "page",
       "source": "https://en.wikipedia.org/wiki/Dogecoin",
-      "quote": "It is considered both the first \" meme coin \", and more specifically the first \"dog coin\".",
-      "sourceId": "src-4",
-      "quoteSha256": "a79d6575c9a418d75efa118514144396e0c4a6fb35f021d1ba765ac5c6bfcdfc"
+      "quote": "Dogecoin features the face of Kabosu from the \" doge \" meme as its logo and namesake.",
+      "sourceId": "src-6",
+      "quoteSha256": "fef745cecb7f651fd873c0bebbff7a0efa7dd0d8a0db95dd51d893fe28d67055"
     },
     {
       "id": "c4",
       "label": "FACT",
-      "text": "Dogecoin was introduced on December 6, 2013 and quickly developed its own online community.",
+      "text": "Dogecoin runs on proof of work, and each block creates a permanent 10,000 DOGE subsidy.",
       "check": "page",
-      "source": "https://en.wikipedia.org/wiki/Dogecoin",
-      "quote": "It was introduced on December 6, 2013, and quickly developed its own online community",
+      "source": "https://protocoldossier.com/projects/dogecoin/",
+      "quote": "Dogecoin runs on proof of work, where miners run computers to confirm transfers and add blocks. Under its fixed rules, each block creates a permanent 10,000 DOGE subsidy.",
       "sourceId": "src-4",
-      "quoteSha256": "392098406e5a0d7c58bba823819557d9b5b90af9c2dee0978e99417ea0fd7195"
+      "quoteSha256": "876ca4a4ceda77293f899e4bf392137bbd857ef18ced5e3b9e171bd62b1b08fe"
     },
     {
       "id": "c5",
       "label": "FACT",
-      "text": "Dogecoin Core uses the Scrypt hashing method for Proof of Work and is adapted from Bitcoin Core.",
+      "text": "Dogecoin uses Scrypt and tracks coins as unspent outputs rather than bank-style account balances.",
       "check": "page",
-      "source": "https://github.com/dogecoin/dogecoin/blob/master/README.md",
-      "quote": "The Dogecoin Core software allows anyone to operate a node in the Dogecoin blockchain networks and uses the Scrypt hashing method for Proof of Work. It is adapted from Bitcoin Core and other cryptocurrencies.",
-      "sourceId": "src-3",
-      "quoteSha256": "0db5897d2336e8a3ee4cf2f919aebce9bac7af8b434667c0fc991720eff2c1b9"
+      "source": "https://protocoldossier.com/projects/dogecoin/",
+      "quote": "Dogecoin uses Scrypt, a proof-of-work puzzle method, and tracks coins as unspent outputs rather than bank-style account balances.",
+      "sourceId": "src-4",
+      "quoteSha256": "d77265cfacdb2c46ff286f9fc7445db1c39c66f6bfc318fc83f15e83f572c4cf"
     },
     {
       "id": "c6",
       "label": "FACT",
-      "text": "Dogecoin is a community-driven cryptocurrency inspired by a Shiba Inu meme.",
+      "text": "AuxPoW merged mining lets compatible miners use the same computing work for Litecoin and Dogecoin at once.",
       "check": "page",
-      "source": "https://github.com/dogecoin/dogecoin/blob/master/README.md",
-      "quote": "Dogecoin is a community-driven cryptocurrency that was inspired by a Shiba Inu meme.",
-      "sourceId": "src-3",
-      "quoteSha256": "87c3214ebdfcac11fe08fbe2d5e2ef01c0b9e3907b98ad4ca4e2df44db048dd0"
+      "source": "https://protocoldossier.com/projects/dogecoin/",
+      "quote": "Auxiliary proof of work (AuxPoW), known as merged mining, lets compatible miners use the same computing work for Litecoin and Dogecoin at once.",
+      "sourceId": "src-4",
+      "quoteSha256": "2052a5ddc4cbdfcbaf30ab1f3395df4af25fd35cb5593d53e4a742f2e1e8e400"
     },
     {
       "id": "c7",
       "label": "FACT",
-      "text": "Starting August 2024, the Dogecoin master branch became the primary integration branch and became unstable, so production binaries should use a tagged version.",
+      "text": "The latest stable Dogecoin Core release in the reviewed list remains 1.14.9, dated 1 December 2024.",
       "check": "page",
-      "source": "https://github.com/dogecoin/dogecoin/blob/master/README.md",
-      "quote": "IMPORTANT: Starting August 2024, the master branch has become the primary integration branch and has become unstable. Please check out a tagged version before compiling production binaries.",
-      "sourceId": "src-3",
-      "quoteSha256": "5455cbdcfb20bce0d8463e7ae65bd2a2ccdbff7c251973f0a5caee0d1047d84c"
+      "source": "https://protocoldossier.com/projects/dogecoin/",
+      "quote": "The latest stable Dogecoin Core release in the reviewed list remains 1.14.9, dated 1 December 2024.",
+      "sourceId": "src-4",
+      "quoteSha256": "70e236ee1d9bf4f6c79241c53228739e94eab0b332adca729edebb83347bd68f"
     },
     {
       "id": "c8",
       "label": "FACT",
-      "text": "Dogecoin uses Scrypt-based hashing, Proof-of-work timestamping, a 1 minute block time, and a block reward of Ð10,000.",
+      "text": "The 15 December checks show no new protocol release and no new merchant integration.",
       "check": "page",
-      "source": "https://en.wikipedia.org/wiki/Dogecoin",
-      "quote": "\"hash_function\":{\"wt\":\"Scrypt-based\"},\"issuance\":{\"wt\":\"\"},\"timestamping\":{\"wt\":\"Proof-of-work\"},\"block_time\":{\"wt\":\"1 minute\"},\"block_reward\":{\"wt\":\"Ð10,000\"}",
+      "source": "https://protocoldossier.com/projects/dogecoin/",
+      "quote": "They show no new protocol release and no new merchant integration.",
       "sourceId": "src-4",
-      "quoteSha256": "dfb00e3a9138a9e69d0a15abad884dc99af7a815fd0dad3edf53c4586188e691"
+      "quoteSha256": "d2785c636438e0213ecbdb7ec639fb6bbf5f51d18cab81636d761d7316afc085"
     },
     {
       "id": "c9",
       "label": "FACT",
-      "text": "Wikipedia lists Dogecoin development status as Active.",
+      "text": "Dogecoin had a fair launch with no token presale, pre-mine, or VC fundraise.",
       "check": "page",
-      "source": "https://en.wikipedia.org/wiki/Dogecoin",
-      "quote": "Development status Active",
-      "sourceId": "src-4",
-      "quoteSha256": "c09334744bb5df61f71b1186deedf6d6777bb2d2b11b0b8a614060184b605796"
+      "source": "https://www.galaxy.com/insights/research/dogecoin-shitcoin-honest",
+      "quote": "Dogecoin had a fair launch , like Bitcoin, meaning there was no token presale, pre-mine, or VC fundraise.",
+      "sourceId": "src-5",
+      "quoteSha256": "64e9887ce22fb21b3ad2f5a8b472881768e0ab9bebf16452d58b7b877578ec50"
     },
     {
       "id": "c10",
-      "label": "DERIVED",
-      "text": "Unlimited supply means Dogecoin does not have a hard supply cap in the source infobox.",
+      "label": "FACT",
+      "text": "HivemindOS-Agents/bee-scouts has 50 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
       "check": "page",
-      "inputs": [
-        "c8"
-      ],
-      "math": "Wikipedia infobox states supply limit Unlimited, therefore no fixed maximum supply is shown."
+      "source": "https://api.github.com/repos/HivemindOS-Agents/bee-scouts/commits?per_page=50&since=2026-11-26T04:05:50.241Z",
+      "sourceId": "src-7"
     },
     {
       "id": "c11",
       "label": "UNKNOWN",
-      "text": "The specific drama arc of Dogecoin after its launch is not established by the pages provided.",
+      "text": "Current beneficial control of Dogecoin Core-related funds is unknown from the pages.",
       "check": "page",
-      "missing": "A dated, sourced history of post-launch disputes, splits, or governance events."
+      "missing": "Current fund control records or an audited statement identifying beneficial control."
     },
     {
       "id": "c12",
-      "label": "FACT",
-      "text": "HivemindOS-Agents/bee-scouts has 50 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "label": "DERIVED",
+      "text": "Dogecoin holders receive no protocol income; miners collect the block subsidy and fees.",
       "check": "page",
-      "source": "https://api.github.com/repos/HivemindOS-Agents/bee-scouts/commits?per_page=50&since=2026-11-26T00:54:05.274Z",
-      "sourceId": "src-7"
+      "inputs": [
+        "c4"
+      ],
+      "math": "c4 states miners collect the subsidy alongside user fees while ordinary holders earn no income is stated in the same source context; combining proof-of-work subsidy (c4) with that statement yields holder income = 0 from protocol issuance/fees."
     }
   ],
   "counts": {
@@ -151,44 +151,58 @@
     "unknown": 2
   },
   "risks": [
-    "The master branch has become unstable since August 2024 and production binaries should use a tagged version, per the Dogecoin Core README.",
-    "Unlimited supply with exactly 5 billion entering circulation each year, shown in Wikipedia's infobox, implies ongoing dilution rather than a fixed cap.",
-    "Wikipedia lists the exchange rate as floating and very volatile.",
-    "The origin was explicitly satirical, which may affect governance and development expectations compared with non-meme protocols.",
-    "Community traction on social platforms is not proof of sustained protocol development; the pages do not confirm current contributor roles."
+    "Holder returns depend on discretionary monetary demand rather than a claim on profits or yield.",
+    "Unlimited supply with exactly 5 billion entering circulation each year creates continuing issuance.",
+    "Reviewed records show no new protocol release or merchant integration in the December checks.",
+    "Colorado register listed Dogecoin Foundation, Inc. as Delinquent on 18 December, marking missing compliance filings.",
+    "Historical fund records do not identify current beneficial control, current signature requirements, or an audited balance."
   ],
   "unknowns": [
     "Whether HivemindOS-Agents/bee-scouts is still shipping: None of its commits in the last 30 days is real work.",
-    "The specific drama arc of Dogecoin after its launch is not established by the pages provided.: A dated, sourced history of post-launch disputes, splits, or governance events."
+    "Current beneficial control of Dogecoin Core-related funds is unknown from the pages.: Current fund control records or an audited statement identifying beneficial control."
   ],
   "wouldChangeMind": [
-    "Finding the actual finished Dogecoin receipt files with sourced drama and unknown fields, which would let the dataset include more than origin and mascot.",
-    "Finding primary documentation of current Dogecoin Core maintainers and release activity, which would upgrade development claims from UNKNOWN to FACT.",
-    "Finding a published Hugging Face dataset under drifterpixel, which would change the status from unpublished to published."
+    "Evidence of a newer stable Core release or active protocol upgrade after 1.14.9.",
+    "Audited fund records identifying current beneficial control and signature requirements.",
+    "Evidence of repeat merchant demand beyond observed native transfers."
   ],
   "sources": [
     {
-      "id": "src-3",
+      "id": "src-4",
       "type": "url",
-      "title": "dogecoin/README.md at master · dogecoin/dogecoin · GitHub",
-      "url": "https://github.com/dogecoin/dogecoin/blob/master/README.md",
-      "finalUrl": "https://github.com/dogecoin/dogecoin/blob/master/README.md",
+      "title": "Dogecoin (DOGE) — Protocol Dossier",
+      "url": "https://protocoldossier.com/projects/dogecoin/",
+      "finalUrl": "https://protocoldossier.com/projects/dogecoin/",
       "status": 200,
-      "fetchedAt": "2026-12-26T00:54:05.274Z",
+      "fetchedAt": "2026-12-26T04:05:48.636Z",
       "extractor": "page-text-v1",
-      "sha256": "fc6f766e4a44a4db9532b6c8bd1f3fe39b56e0c3486ee427a7cded49770593ac",
-      "bytes": 210304,
-      "quote": "The Dogecoin Core software allows anyone to operate a node in the Dogecoin blockchain networks and uses the Scrypt hashing method for Proof of Work. It is adapted from Bitcoin Core and other cryptocurrencies.",
-      "quoteSha256": "0db5897d2336e8a3ee4cf2f919aebce9bac7af8b434667c0fc991720eff2c1b9"
+      "sha256": "e250b134849cc584418a640e90370d0430288860c4bef163fe57aeb26f9f913e",
+      "bytes": 184863,
+      "quote": "Dogecoin runs on proof of work, where miners run computers to confirm transfers and add blocks. Under its fixed rules, each block creates a permanent 10,000 DOGE subsidy.",
+      "quoteSha256": "876ca4a4ceda77293f899e4bf392137bbd857ef18ced5e3b9e171bd62b1b08fe"
     },
     {
-      "id": "src-4",
+      "id": "src-5",
+      "type": "url",
+      "title": "Dogecoin: The Most Honest Sh*tcoin | Galaxy",
+      "url": "https://www.galaxy.com/insights/research/dogecoin-shitcoin-honest",
+      "finalUrl": "https://www.galaxy.com/insights/research/dogecoin-shitcoin-honest",
+      "status": 200,
+      "fetchedAt": "2026-12-26T04:05:48.618Z",
+      "extractor": "page-text-v1",
+      "sha256": "d6991b15e6ff5d4b4a4171cb938bb8075df41e82d31b6341acc8b1eab6b5a946",
+      "bytes": 225078,
+      "quote": "Dogecoin had a fair launch , like Bitcoin, meaning there was no token presale, pre-mine, or VC fundraise.",
+      "quoteSha256": "64e9887ce22fb21b3ad2f5a8b472881768e0ab9bebf16452d58b7b877578ec50"
+    },
+    {
+      "id": "src-6",
       "type": "url",
       "title": "Dogecoin - Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Dogecoin",
       "finalUrl": "https://en.wikipedia.org/wiki/Dogecoin",
       "status": 200,
-      "fetchedAt": "2026-12-26T00:54:01.938Z",
+      "fetchedAt": "2026-12-26T04:05:48.635Z",
       "extractor": "page-text-v1",
       "sha256": "a6c5e191c5753341b1b49af0a5311f7b943a6e0e0191ce813228b61997cf85e1",
       "bytes": 514914,
@@ -196,27 +210,13 @@
       "quoteSha256": "62c468c3ed00199e66878acfdec03e709976f7b0e98114fe1cb5de58543cd0b0"
     },
     {
-      "id": "src-5",
-      "type": "url",
-      "title": "Dogecoin · GitHub",
-      "url": "https://github.com/dogecoin",
-      "finalUrl": "https://github.com/dogecoin",
-      "status": 200,
-      "fetchedAt": "2026-12-26T00:54:04.374Z",
-      "extractor": "page-text-v1",
-      "sha256": "be6f22a5602dd6958a3738fa431784418d297625f976e67c7386a620d7956f17",
-      "bytes": 222121,
-      "quote": "You switched accounts on another tab or window.",
-      "quoteSha256": "4ac799df5144579b343a658cf230d3bccc74d2647af5ca068556e9f00cf45c44"
-    },
-    {
       "id": "src-7",
       "type": "api",
       "title": "GitHub commits of HivemindOS-Agents/bee-scouts",
-      "url": "https://api.github.com/repos/HivemindOS-Agents/bee-scouts/commits?per_page=50&since=2026-11-26T00:54:05.274Z",
-      "fetchedAt": "2026-12-26T00:53:59.937Z",
+      "url": "https://api.github.com/repos/HivemindOS-Agents/bee-scouts/commits?per_page=50&since=2026-11-26T04:05:50.241Z",
+      "fetchedAt": "2026-12-26T04:05:45.865Z",
       "extractor": "proof-read-v1",
-      "responseSha256": "a2b0b6c6191c4770749ad66d0841620e78c504c76075a4cd0440070cd3fca8fd"
+      "responseSha256": "6278cda55ce878d0ba0b2386f42dd7dbfa6e55b2cc5bc899c53b21219d7dc578"
     }
   ],
   "sourceFormat": "record-v1",
