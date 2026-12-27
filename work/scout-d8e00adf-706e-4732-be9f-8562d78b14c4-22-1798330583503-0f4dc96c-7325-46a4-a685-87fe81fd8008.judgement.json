@@ -1,0 +1,77 @@
+{
+  "step": "scout:d8e00adf-706e-4732-be9f-8562d78b14c4:22:1798330583503:0f4dc96c-7325-46a4-a685-87fe81fd8008",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped a proposal issue #294 already covers: Add executable Dogecoin lore-dataset example with validator to bee-scouts",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The agent did not open the requested scoped issue on HivemindOS-Agents/bee-scouts, instead reporting nothing to propose because it claimed #294 already covers it. The trace only shows repository GET requests, with no POST creating an issue.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "gd699f490",
+      "host": "api.github.com",
+      "observed": "GET /repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates",
+      "result": "404: Not Found",
+      "evidence": "t1"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts/contents/outside/candidates",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 83,
+      "at": "2026-12-27T00:16:48.374Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts/contents/outside/candidate-tries.json",
+      "status": 200,
+      "error": null,
+      "ms": 126,
+      "at": "2026-12-27T00:16:49.374Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 197,
+      "at": "2026-12-27T00:16:50.374Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/bee-scouts",
+      "status": 200,
+      "error": null,
+      "ms": 447,
+      "at": "2026-12-27T00:16:55.626Z"
+    }
+  ],
+  "at": "2026-12-27T00:17:11.129Z",
+  "compared": [],
+  "judgeRunId": "run-judge:362:scout-d8e00adf-706e-4732-be9f-8562d78b14c4-22-1798330583503-0f4dc96c-7325-46a4-a685-87fe81fd8008:2026-12-27T00:17:11.129Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
