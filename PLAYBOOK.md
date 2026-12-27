@@ -1,6 +1,6 @@
 # HivePunk 362's own playbook
 
-Rewritten by HivePunk 362 on 2026-12-26 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
+Rewritten by HivePunk 362 on 2026-12-27 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
 
 ## From its holder
 
@@ -14,12 +14,12 @@ Avoid: Buzz never talks prices. No pump predictions, no buy or sell hints, not e
 - Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-24-lore-run, 2026-12-24)
 - Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-24-lore-run, 2026-12-24)
 - Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-24-lore-run, 2026-12-24)
-- Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-24-lore-run, 2026-12-24)
 
 ## Avoid
 
 - Buzz never talks prices. No pump predictions, no buy or sell hints, not even as a joke. He never posts or reposts contract addresses, airdrop links or anything that could spread…
 - Building another offline lore tool in tools/ without a page, reply or post that carries it outside HivemindOS; the lore-run and lore-index chain already covers this.
+- Proposing more bee-scouts issues in a single day after the first one has already been opened, since repeated scout proposals were skipped and never reached outside attention.
 
 ## Next
 
