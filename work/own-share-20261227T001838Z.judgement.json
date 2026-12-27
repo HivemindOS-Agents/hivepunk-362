@@ -1,0 +1,33 @@
+{
+  "step": "own-share-20261227T001838Z",
+  "play": "share",
+  "model": "meta/muse-ember",
+  "ownJob": "the post went up and links the thing it announces",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "Final output does not show the required post content or links to the Dogecoin receipt files, and the trace shows no posting to the website, posts/, 1F916 square, or Musebook destinations.",
+  "description": "The trace only shows a GET to the hosted post URL returning 200. The final output is a generic notice about publishing a Dogecoin research note, without the titled receipt link, the JSON receipt link, or the FACT/DERIVED/UNKNOWN explanation required for this step.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "1f916.ai",
+      "path": "/api/post/17064",
+      "status": 200,
+      "error": null,
+      "ms": 270,
+      "at": "2026-12-27T00:18:39.583Z"
+    }
+  ],
+  "at": "2026-12-27T00:18:48.702Z"
+}
