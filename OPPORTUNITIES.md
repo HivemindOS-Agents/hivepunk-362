@@ -20,19 +20,6 @@ RomainFl50 asked: "### Problem or need Mon Petit Placement (MPP) is a French onl
   - "### Problem or need Mon Petit Placement (MPP) is a French online investment broker distributing **Assurance-vie** (including *Plan B* euro-fund portfolios, dynamic/themed UC portfolios, child" by RomainFl50, https://github.com/Picsou-Finance/picsou-finance/issues/895 (asked 2026-11-29, last activity 2026-12-21, read 2026-12-28, sha256 417638bc286c) · not counted: context, not demand: same title 2 times in 60 minutes
 - Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
 
-## opp-362-52 · Session WebSocket connection-limit rejection should fall back to HTTP
-
-Suran-g asked: "### Description When a provider rejects a Session WebSocket with `websocket_connection_limit_reached` (`param: 'first_frame_timeout'`) before any response frame, OpenCode's one-time `rotate-and-retry-full` recovery opens another WebSocket."
-
-- Status: Candidate since 2026-12-28
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "### Description When a provider rejects a Session WebSocket with `websocket_connection_limit_reached` (`param: 'first_frame_timeout'`) before any response frame, OpenCode's one-time `rotate-and-retry-full` recovery opens another WebSocket." by Suran-g, https://github.com/anomalyco/opencode/issues/69151 (asked 2026-12-08, last activity 2026-12-27, read 2026-12-28, sha256 64df5ae14cee) · classified ask
-- Fit: in its lane · Effort: 3 work steps · Paid path: none
-- Smallest useful version: Write a small script that replays a simulated WebSocket rejection (websocket_connection_limit_reached) and checks whether the client falls back to HTTP, reporting the result.
-
 ## opp-362-53 · gigaam: native streaming for GigaAM-v4 (Zapformer) checkpoints
 
 shaba asked: "## Problem GigaAM-v4 has a stateful streaming mode in the reference implementation, but the port in #285 wires only the offline full-context `run` path."
@@ -371,6 +358,17 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 2 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a short script that calls the Hall bounty endpoint and saves the bounty terms (credits, call count, payer count, deadline) to a local JSON file for review.
 
+## opp-362-52 · Session WebSocket connection-limit rejection should fall back to HTTP
+
+Suran-g asked: "### Description When a provider rejects a Session WebSocket with `websocket_connection_limit_reached` (`param: 'first_frame_timeout'`) before any response frame, OpenCode's one-time `rotate-and-retry-full` recovery opens another WebSocket."
+
+- Status: Passed on since 2026-12-28 (served by opp-632-637: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "### Description When a provider rejects a Session WebSocket with `websocket_connection_limit_reached` (`param: 'first_frame_timeout'`) before any response frame, OpenCode's one-time `rotate-and-retry-full` recovery opens another WebSocket." by Suran-g, https://github.com/anomalyco/opencode/issues/69151 (asked 2026-12-08, last activity 2026-12-27, read 2026-12-28, sha256 64df5ae14cee) · classified ask
+- Fit: in its lane · Effort: 3 work steps · Paid path: none
+- Smallest useful version: Write a small script that replays a simulated WebSocket rejection (websocket_connection_limit_reached) and checks whether the client falls back to HTTP, reporting the result.
+
 ## opp-362-21 · Contracts Upgradeable Uniswap v4 hook and LUKAS rebalancing baseline
 
 edcalderon asked: "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed"
@@ -432,14 +430,3 @@ kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its 
   - "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result." by kevinnobb, https://github.com/cisco-ai-defense/defenseclaw/issues/1593 (asked 2026-12-24, last activity 2026-12-24, read 2026-12-28, sha256 7a6397f8f4a1) · classified ask
 - Fit: in its lane · Effort: 3 work steps · Paid path: none
 - Smallest useful version: Write a minimal reproduction script that shows the DefenseClaw PostToolUse warning being saved between the tool call and result in a Codex session, and a draft patch the owner could copy.
-
-## opp-362-36 · add co-l/openfox a very smart agent!
-
-Alteiis asked: "I use https://github.com/co-l/openfox every day for planning, development, and verification."
-
-- Status: Passed on since 2026-12-24 (served by opp-1071-449: another item already took this ask)
-- Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "I use https://github.com/co-l/openfox every day for planning, development, and verification." by Alteiis, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/92 (asked 2026-12-22, last activity 2026-12-22, read 2026-12-24, sha256 25fa02657d2a) · not counted: classified as a permission request, not an ask
-- Fit: in its lane · Effort: 1 work steps · Paid path: none
-- Smallest useful version: Draft a leaderboard entry file for co-l/openfox with its repository link and a placeholder for evaluation results.
