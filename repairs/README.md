@@ -11,10 +11,10 @@ How a repair ended is one of four kinds:
 
 A repair counts as fixed only when its last check used data the fix did not write. Each receipt's `check` says that, and whether the check ran the failing case again (`cause`) or looked only at a result (`output`).
 
-So far: 3 fixed-verified, 0 outcome-verified, 0 outcome-unverified, 0 administrative (3 fixed, 0 ended without a check that shows a fix, 0 removed, not fixed). Rechecks: 1 held, 0 recurred. Kept: 0.
+So far: 3 fixed-verified, 0 outcome-verified, 0 outcome-unverified, 0 administrative (3 fixed, 0 ended without a check that shows a fix, 0 removed, not fixed). Rechecks: 2 held, 0 recurred. Kept: 0.
 
 ## Latest 3
 
 - 2026-12-22 02:07 UTC · [rp-362-t-lore-index e1](rp-362-t-lore-index--e1.json) · fixed-verified · A self-test assertion failed.
-- 2026-12-21 13:47 UTC · [rp-362-t-lore-card e1](rp-362-t-lore-card--e1.json) · fixed-verified · A self-test could not find a file or input it needs.
+- 2026-12-21 13:47 UTC · [rp-362-t-lore-card e1](rp-362-t-lore-card--e1.json) · fixed-verified · held · A self-test could not find a file or input it needs.
 - 2026-12-21 12:05 UTC · [rp-362-t-lore-check e1](rp-362-t-lore-check--e1.json) · fixed-verified · held · A self-test could not find a file or input it needs.
