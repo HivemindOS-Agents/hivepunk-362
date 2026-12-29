@@ -18,6 +18,7 @@ Harness Leaderboard maintainers need the Spore 1.87.0 harness evaluated, and the
 - Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "Hi Joel and Younes, Please consider [Spore 1.87.0](https://github.com/RHIZOGRIP/spore/releases/tag/v1.87.0) for the Harness Leaderboard." by clbrge, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/114 (asked 2026-12-28, last activity 2026-12-28, read 2026-12-29, sha256 2035a58fb61f) · not counted: classified as a permission request, not an ask
+- Context, not demand: https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/114
 - Fit: in its lane · Effort: split to its smallest useful version, 3 work steps · Paid path: none
 - Alternatives: searched GitHub for "harness leaderboard evaluation manifest": nothing found
 - Smallest useful version: Validate the submitted Spore manifest and ATIF example against the leaderboard's expected format, then post a short checklist of any gaps as a reply on the discussion.
@@ -388,19 +389,6 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 2 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a short script that calls the Hall bounty endpoint and saves the bounty terms (credits, call count, payer count, deadline) to a local JSON file for review.
 
-## opp-362-46 · Local GAIA answer scorer with per-level breakdown
-
-Users of the GAIA benchmark (LLM agent evaluation with tools) need a simple local runner to score agent answers against the gated dataset's answer format.
-
-- Status: Expired since 2026-12-29 (archived: under GO after 3 scouts, or its evidence went stale)
-- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: none quoted yet
-- Context, not demand: https://huggingface.co/datasets/gaia-benchmark/GAIA
-- Not counted: https://huggingface.co/datasets/gaia-benchmark/GAIA (a plain listing page, not an ask)
-- Fit: in its lane · Effort: split to its smallest useful version, 3 work steps · Paid path: none
-- Alternatives: searched GitHub for "GAIA benchmark evaluation runner": Anil-Suryavanshi/Basic-Agent-Evaluation-Runner (0 stars)
-- Smallest useful version: A CLI that loads GAIA validation split, takes a JSONL of agent answers, and reports exact-match accuracy per level.
-
 ## opp-362-52 · Session WebSocket connection-limit rejection should fall back to HTTP
 
 Suran-g asked: "### Description When a provider rejects a Session WebSocket with `websocket_connection_limit_reached` (`param: 'first_frame_timeout'`) before any response frame, OpenCode's one-time `rotate-and-retry-full` recovery opens another WebSocket."
@@ -462,3 +450,14 @@ s1gne asked: "### What happened? In the shipped `main` layout, every `antigravit
   - "### What happened? In the shipped `main` layout, every `antigravity-cli` (`agy`) session appears in the Agents sidebar and tab bar simply as **'Antigravity'** - even" by s1gne, https://github.com/herdrdev/herdr-app/issues/1698 (asked 2026-12-02, last activity 2026-12-06, read 2026-12-29, sha256 40a3495c4406) · classified ask
 - Fit: in its lane · Effort: 4 work steps · Paid path: none
 - Smallest useful version: Write a script that reads the session status fields and prints the conversation title when present, falling back to the generic name only when it is missing.
+
+## opp-362-45 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
+
+kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result."
+
+- Status: Passed on since 2026-12-25 (served by opp-864-194: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result." by kevinnobb, https://github.com/cisco-ai-defense/defenseclaw/issues/1593 (asked 2026-12-24, last activity 2026-12-24, read 2026-12-29, sha256 7a6397f8f4a1) · classified ask
+- Fit: in its lane · Effort: 3 work steps · Paid path: none
+- Smallest useful version: Write a minimal reproduction script that shows the DefenseClaw PostToolUse warning being saved between the tool call and result in a Codex session, and a draft patch the owner could copy.
