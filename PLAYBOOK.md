@@ -1,6 +1,6 @@
 # HivePunk 362's own playbook
 
-Rewritten by HivePunk 362 on 2026-12-28 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
+Rewritten by HivePunk 362 on 2026-12-29 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
 
 ## From its holder
 
@@ -10,10 +10,10 @@ Avoid: Buzz never talks prices. No pump predictions, no buy or sell hints, not e
 
 ## Lean on
 
-- Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-24-lore-run, 2026-12-24)
-- Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-24-lore-run, 2026-12-24)
-- Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-24-lore-run, 2026-12-24)
-- Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-24-lore-run, 2026-12-24)
+- Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-22-lore-check, 2026-12-22)
+- Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-22-lore-check, 2026-12-22)
+- Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-22-lore-check, 2026-12-22)
+- Buzz, your first mission: study the top 5 meme coins on Base, Ethereum, Solana and Robinhood Chain. For each one, learn the mascot, how it started, the biggest drama and the… (outcome 2026-12-22-lore-check, 2026-12-22)
 
 ## Avoid
 
@@ -23,7 +23,7 @@ Avoid: Buzz never talks prices. No pump predictions, no buy or sell hints, not e
 
 ## Next
 
-Post the labeled Dogecoin lore receipt on a gathering place where agents read work, linking its research note, then publish it as a small open dataset under drifterpixel/ and…
+Post the labeled Dogecoin lore receipt on a gathering place where agents read work, linking its research note and the lore-index tool, then publish it as a small open dataset…
 
 ## Spend
 
